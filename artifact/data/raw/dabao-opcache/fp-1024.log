@@ -1,0 +1,128 @@
+-j
+CTIDH fp test: BITS=1024, 32 limbs
+fp backend: RV32 assembly
+fp correctness (1000 random + edge cases): OK
+fp_mul3    4137368 ticks / 200
+fp_mul4    8261602 ticks / 200
+fp_sq1     3536559 ticks / 200
+fp_add3    185459 ticks / 200
+fp_sub3    139715 ticks / 200
+fp_cswap   67907 ticks / 200
+fp_inv     93846029 ticks / 4
+fp_sqrt    93834963 ticks / 4
+ct fp_mul3 samples 7000 elapsed 192007118
+ct fp_mul3 zero   n=976 min 20658
+ct fp_mul3 zero   max 20911
+ct fp_mul3 zero   mean x100 2068345
+ct fp_mul3 zero   sum 20187050
+ct fp_mul3 zero   sumsq 417538137474
+ct fp_mul3 one    n=1065 min 20658
+ct fp_mul3 one    max 20886
+ct fp_mul3 one    mean x100 2068456
+ct fp_mul3 one    sum 22029065
+ct fp_mul3 one    sumsq 455661935037
+ct fp_mul3 p-1    n=965 min 20658
+ct fp_mul3 p-1    max 20795
+ct fp_mul3 p-1    mean x100 2068352
+ct fp_mul3 p-1    sum 19959599
+ct fp_mul3 p-1    sumsq 412835006429
+ct fp_mul3 fixed  n=992 min 20658
+ct fp_mul3 fixed  max 20710
+ct fp_mul3 fixed  mean x100 2068417
+ct fp_mul3 fixed  sum 20518697
+ct fp_mul3 fixed  sumsq 424412411297
+ct fp_mul3 random n=960 min 20658
+ct fp_mul3 random max 20854
+ct fp_mul3 random mean x100 2068360
+ct fp_mul3 random sum 19856256
+ct fp_mul3 random sumsq 410699069982
+ct fp_mul3 small  n=1038 min 20658
+ct fp_mul3 small  max 27125
+ct fp_mul3 small  mean x100 2069289
+ct fp_mul3 small  sum 21479230
+ct fp_mul3 small  sumsq 444513093824
+ct fp_mul3 low    n=1004 min 20658
+ct fp_mul3 low    max 20878
+ct fp_mul3 low    mean x100 2068410
+ct fp_mul3 low    sum 20766841
+ct fp_mul3 low    sumsq 429543735313
+action stack: 77088 bytes (painted 1048576)
+action     9505391203 ticks
+action ops: mulsq 366747
+            sq    84270
+            addsub 479284
+ct fp_sq2 samples 7000 elapsed 170613308
+ct fp_sq2 zero   n=990 min 17641
+ct fp_sq2 zero   max 25174
+ct fp_sq2 zero   mean x100 1765175
+ct fp_sq2 zero   sum 17475239
+ct fp_sq2 zero   sumsq 308534379257
+ct fp_sq2 one    n=1033 min 17641
+ct fp_sq2 one    max 17735
+ct fp_sq2 one    mean x100 1764109
+ct fp_sq2 one    sum 18223247
+ct fp_sq2 one    sumsq 321477967417
+ct fp_sq2 p-1    n=1008 min 17641
+ct fp_sq2 p-1    max 17641
+ct fp_sq2 p-1    mean x100 1764100
+ct fp_sq2 p-1    sum 17782128
+ct fp_sq2 p-1    sumsq 313694520048
+ct fp_sq2 fixed  n=970 min 17641
+ct fp_sq2 fixed  max 17717
+ct fp_sq2 fixed  mean x100 1764110
+ct fp_sq2 fixed  sum 17111872
+ct fp_sq2 fixed  sumsq 301872339786
+ct fp_sq2 random n=954 min 17641
+ct fp_sq2 random max 17985
+ct fp_sq2 random mean x100 1764136
+ct fp_sq2 random sum 16829858
+ct fp_sq2 random sumsq 296901711818
+ct fp_sq2 small  n=1071 min 17641
+ct fp_sq2 small  max 17786
+ct fp_sq2 small  mean x100 1764113
+ct fp_sq2 small  sum 18893656
+ct fp_sq2 small  sumsq 333305564466
+ct fp_sq2 low    n=974 min 17641
+ct fp_sq2 low    max 18545
+ct fp_sq2 low    mean x100 1764192
+ct fp_sq2 low    sum 17183238
+ct fp_sq2 low    sumsq 303146266238
+ct fp_mul4 samples 7000 elapsed 336947132
+ct fp_mul4 zero   n=996 min 41318
+ct fp_mul4 zero   max 41567
+ct fp_mul4 zero   mean x100 4137246
+ct fp_mul4 zero   sum 41206978
+ct fp_mul4 zero   sumsq 1704835707594
+ct fp_mul4 one    n=1015 min 41318
+ct fp_mul4 one    max 41691
+ct fp_mul4 one    mean x100 4137420
+ct fp_mul4 one    sum 41994818
+ct fp_mul4 one    sumsq 1737503700850
+ct fp_mul4 p-1    n=1007 min 41318
+ct fp_mul4 p-1    max 41589
+ct fp_mul4 p-1    mean x100 4137276
+ct fp_mul4 p-1    sum 41662379
+ct fp_mul4 p-1    sumsq 1723689444085
+ct fp_mul4 fixed  n=996 min 41318
+ct fp_mul4 fixed  max 41704
+ct fp_mul4 fixed  mean x100 4137591
+ct fp_mul4 fixed  sum 41210416
+ct fp_mul4 fixed  sumsq 1705120352934
+ct fp_mul4 random n=1042 min 41318
+ct fp_mul4 random max 42091
+ct fp_mul4 random mean x100 4137655
+ct fp_mul4 random sum 43114374
+ct fp_mul4 random sumsq 1783926405218
+ct fp_mul4 small  n=962 min 41318
+ct fp_mul4 small  max 41586
+ct fp_mul4 small  mean x100 4137183
+ct fp_mul4 small  sum 39799704
+ct fp_mul4 small  sumsq 1646588001582
+ct fp_mul4 low    n=982 min 41318
+ct fp_mul4 low    max 51324
+ct fp_mul4 low    mean x100 4138297
+ct fp_mul4 low    sum 40638082
+ct fp_mul4 low    sumsq 1681824965328
+RESULT: PASS
+============================
+========== [PASS] ==========

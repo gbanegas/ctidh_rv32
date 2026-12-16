@@ -1,0 +1,11 @@
+BENCH: CTIDH-1024
+iterations: 4
+keygen_min: 9495117189
+keygen_max: 10052887001
+keygen_avg: 9879688771
+shared_min: 10360731559
+shared_max: 10958429613
+shared_avg: 10521338350
+stack_remaining: 2095584
+BENCH_DONE
+========== [PASS] ==========

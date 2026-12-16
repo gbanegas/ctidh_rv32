@@ -1,0 +1,113 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0x1220c
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+============================
+CTIDH fp test: BITS=1024, 32 limbs
+fp backend: RSA accelerator (mul/sq), RV32 assembly (rest)
+fp correctness (1000 random + edge cases): OK
+fp_mul3    1260937 ticks / 200
+fp_sq1     1263336 ticks / 200
+fp_add3    226151 ticks / 200
+fp_sub3    171751 ticks / 200
+fp_cswap   86951 ticks / 200
+fp_inv     30075233 ticks / 4
+fp_sqrt    30057727 ticks / 4
+ct fp_mul3 samples 7000000 elapsed 77870444960
+ct fp_mul3 zero   n=999729 min 6300
+ct fp_mul3 zero   max 6301
+ct fp_mul3 zero   mean x100 630098
+ct fp_mul3 zero   sum 6299276794
+ct fp_mul3 zero   sumsq 39691644578494
+ct fp_mul3 one    n=999163 min 6300
+ct fp_mul3 one    max 6301
+ct fp_mul3 one    mean x100 630098
+ct fp_mul3 one    sum 6295710702
+ct fp_mul3 one    sumsq 39669176359002
+ct fp_mul3 p-1    n=1000122 min 6300
+ct fp_mul3 p-1    max 6301
+ct fp_mul3 p-1    mean x100 630098
+ct fp_mul3 p-1    sum 6301753319
+ct fp_mul3 p-1    sumsq 39707250624119
+ct fp_mul3 fixed  n=1001082 min 6300
+ct fp_mul3 fixed  max 6301
+ct fp_mul3 fixed  mean x100 630098
+ct fp_mul3 fixed  sum 6307802368
+ct fp_mul3 fixed  sumsq 39745366242568
+ct fp_mul3 random n=999719 min 6300
+ct fp_mul3 random max 6301
+ct fp_mul3 random mean x100 630098
+ct fp_mul3 random sum 6299214225
+ct fp_mul3 random sumsq 39691253109525
+ct fp_mul3 small  n=1000018 min 6300
+ct fp_mul3 small  max 6301
+ct fp_mul3 small  mean x100 630098
+ct fp_mul3 small  sum 6301098113
+ct fp_mul3 small  sumsq 39703122788513
+ct fp_mul3 low    n=1000167 min 6300
+ct fp_mul3 low    max 6301
+ct fp_mul3 low    mean x100 630098
+ct fp_mul3 low    sum 6302036907
+ct fp_mul3 low    sumsq 39709037783007
+action stack: 76224 bytes (painted 298800)
+action     3400482052 ticks
+action ops: mulsq 366099
+            sq    84054
+            addsub 478672
+ct fp_sq2 samples 7000000 elapsed 77968448893
+ct fp_sq2 zero   n=1000797 min 6312
+ct fp_sq2 zero   max 6313
+ct fp_sq2 zero   mean x100 631298
+ct fp_sq2 zero   sum 6318016096
+ct fp_sq2 zero   sumsq 39885538630168
+ct fp_sq2 one    n=1000168 min 6312
+ct fp_sq2 one    max 6313
+ct fp_sq2 one    mean x100 631298
+ct fp_sq2 one    sum 6314045291
+ct fp_sq2 one    sumsq 39860471392667
+ct fp_sq2 p-1    n=1000149 min 6312
+ct fp_sq2 p-1    max 6313
+ct fp_sq2 p-1    mean x100 631298
+ct fp_sq2 p-1    sum 6313925402
+ct fp_sq2 p-1    sumsq 39859714899506
+ct fp_sq2 fixed  n=1000072 min 6312
+ct fp_sq2 fixed  max 6313
+ct fp_sq2 fixed  mean x100 631298
+ct fp_sq2 fixed  sum 6313439057
+ct fp_sq2 fixed  sumsq 39856643063393
+ct fp_sq2 random n=999411 min 6312
+ct fp_sq2 random max 6313
+ct fp_sq2 random mean x100 631298
+ct fp_sq2 random sum 6309266197
+ct fp_sq2 random sumsq 39830300006509
+ct fp_sq2 small  n=999313 min 6312
+ct fp_sq2 small  max 6313
+ct fp_sq2 small  mean x100 631298
+ct fp_sq2 small  sum 6308647577
+ct fp_sq2 small  sumsq 39826394999297
+ct fp_sq2 low    n=1000090 min 6312
+ct fp_sq2 low    max 6313
+ct fp_sq2 low    mean x100 631298
+ct fp_sq2 low    sum 6313552761
+ct fp_sq2 low    sumsq 39857361318585
+RESULT: PASS
+============================
+
+========== [PASS] ==========úESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038def6
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0x1220c
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+============================
+CTIDH fp test: BITS=1024, 32 limbs
+fp backend: RSA accelerator (mul/sq), RV32 assembly (rest)

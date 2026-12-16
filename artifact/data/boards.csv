@@ -1,0 +1,10 @@
+board,size,op,iterations,min,max,avg,mhz,source
+Dabao,511,keygen,10,2313575900,2524638789,2401348702,350,benchmarks/dabao.csv (fa52443-dirty; run before the memory restructuring - re-measure on the final tree)
+Dabao,511,shared,10,2410137717,2499863419,2457590572,350,benchmarks/dabao.csv (fa52443-dirty; re-measure on the final tree)
+Dabao,1024,keygen,4,9435269754,9971076893,9804121304,350,benchmarks/dabao.csv (fa52443-dirty; re-measure on the final tree)
+Dabao,1024,shared,4,10246530572,10818148893,10399979004,350,benchmarks/dabao.csv (fa52443-dirty; re-measure on the final tree)
+Dabao,2048,keygen,2,35002768489,38931107651,36966938070,350,benchmarks/dabao.csv (fa52443-dirty; re-measure on the final tree)
+Dabao,2048,shared,2,42466685020,46296594818,44381639919,350,benchmarks/dabao.csv (fa52443-dirty; re-measure on the final tree)
+ESP32-C3,511,keygen,,,,,160,TODO
+ESP32-C3,1024,keygen,,,,,160,TODO
+ESP32-C3,2048,keygen,,,,,160,TODO

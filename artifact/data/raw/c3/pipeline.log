@@ -1,0 +1,17 @@
+cpu: 160 MHz (clk src 1)
+PIPE_START (body insns + 2 loop insns per iteration)
+PIPE add_indep      cycles/iter=19.99  per-insn=1.11
+PIPE add_dep        cycles/iter=19.99  per-insn=1.11
+PIPE mul_indep      cycles/iter=20.99  per-insn=1.16
+PIPE mulhu_indep    cycles/iter=84.99  per-insn=4.72
+PIPE mul_dep        cycles/iter=20.99  per-insn=1.16
+PIPE mul_use0       cycles/iter=20.99  per-insn=1.16
+PIPE mul_mulhu      cycles/iter=52.99  per-insn=2.94
+PIPE lw_indep       cycles/iter=36.99  per-insn=2.05
+PIPE lw_use0        cycles/iter=36.99  per-insn=2.05
+PIPE lw_use2        cycles/iter=26.99  per-insn=1.49
+PIPE sw             cycles/iter=36.99  per-insn=2.05
+PIPE sltu           cycles/iter=20.99  per-insn=1.16
+PIPE limb_step      cycles/iter=27.99  per-insn=1.55
+PIPE limb_step2     cycles/iter=32.99  per-insn=1.64
+PIPE_DONE

@@ -1,0 +1,44 @@
+€x€ÀESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0x11e20
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+============================
+SCHEME:  CTIDH-1024
+PK bytes:  128
+SK bytes:  130
+SS bytes:  128
+---
+iter 0: keygen OK  shared OK  match OK
+  keygen cycles: 2602198197
+  shared cycles: 2913969245
+  pk_a: a09112834b23bb32f18c22f57721abae328e35d0042a4909aeef1d72309a2e9006d670c3c05c18b4e8742cee57a5f7e3a9f54a56b6605827ce658cd62a0fddb8
+        df31a598cc5b85974e802354dd4d15cb8d2140e1b56f8310976610c78d138ce324ccf4292c29117db7eb723826a51445ba25a80e2206836f6407a742d15c8504
+  ss:   46b226749ccab946d506adc6eba8b7c6fd8ab86a155e90f34237d07f620367ec3c6a47c9162d5dc091c3b9bf4033769534d8d1378dbd7c5b432347b2251d6df1
+        9359c055155b9622579fb0d2668099a3d163964b5dbb7d1e7ee9da1913ac8e469646da50883b54c99f0fc9071638e5d7c24598bbd9799c3b2e800c17817e2104
+VALIDATE: OK
+---
+stack_remaining: 303248
+RESULT: PASS
+============================
+
+========== [PASS] ==========úESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038e0be
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0x11e20
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+============================
+SCHEME:  CTIDH-1024
+PK bytes:  128
+SK bytes:  130
+SS bytes:  128
+---

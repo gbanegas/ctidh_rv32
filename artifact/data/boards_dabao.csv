@@ -1,0 +1,7 @@
+board,size,op,iterations,min,max,avg,mhz,source
+Dabao,511,keygen,10,2215349604,2410492894,2296395803,350,data/raw/dabao/bench-511.log
+Dabao,511,shared,10,2305803040,2388899468,2349617036,350,data/raw/dabao/bench-511.log
+Dabao,1024,keygen,4,9179960347,9688377010,9529158338,350,data/raw/dabao/bench-1024.log
+Dabao,1024,shared,4,9959473045,10501811284,10105308951,350,data/raw/dabao/bench-1024.log
+Dabao,2048,keygen,2,34393243192,38164702680,36278972936,350,data/raw/dabao/bench-2048.log
+Dabao,2048,shared,2,41686229061,45361741160,43523985110,350,data/raw/dabao/bench-2048.log

@@ -1,0 +1,8 @@
+# SHA-256 of the images flashed for data/raw/c3-ct-fullrange (built from the sources in SOURCES.sha256,
+# riscv32-esp-elf GCC 15.2.0, PLATFORM=esp32c3, by validation/07_c3_board.sh)
+0d1c36efe6ef12fc97b7b80c53910c45df15e06ffbbdfa3a958ff6159488828a  ct-hw-ctidh-511.bin  (CTIDH_HWMUL=1 CT_SAMPLES=7000000)
+4a1148c00522467d604b835f813320d3c7ea968f2d8314e18d65d742c761247d  ct-hw-ctidh-1024.bin  (CTIDH_HWMUL=1 CT_SAMPLES=7000000)
+707b3468996cdaeca0a95b31763f27eeaed55e361f5c9085eb2046122db95df4  ct-hw-ctidh-2048.bin  (CTIDH_HWMUL=1 CT_SAMPLES=7000000)
+66347470c77f3884442f7891124f91944c3f5bdcf8c71fc8dba45707b982bbec  fp-asm-ctidh-511.bin  (CTIDH_HWMUL=0)
+74d809cd2167e5be3e5e089858ca41c97419692072c985a87889c109a523367b  fp-asm-ctidh-1024.bin  (CTIDH_HWMUL=0)
+ea668a991001b70e2f4cf485c4e0574b203fbb24995d8b5c52a71cf2df3c6e9d  fp-asm-ctidh-2048.bin  (CTIDH_HWMUL=0)

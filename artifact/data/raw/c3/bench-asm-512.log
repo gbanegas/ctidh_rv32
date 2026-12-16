@@ -1,0 +1,32 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0xffe8
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+BENCH: CTIDH-512
+iterations: 10
+keygen_min: 3935051039
+keygen_max: 4103275186
+keygen_avg: 4009504917
+shared_min: 3982605632
+shared_max: 4434026200
+shared_avg: 4091249721
+stack_remaining: 311680
+BENCH_DONE
+
+========== [PASS] ==========úESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038c724
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0xffe8
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+BENCH: CTIDH-512
+iterations: 10

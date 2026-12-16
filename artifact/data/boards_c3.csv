@@ -1,0 +1,25 @@
+board,size,op,iterations,min,max,avg,mhz,source
+ESP32-C3 (asm),1024,keygen,4,10561535844,11153389862,10968299584,160,data/raw/c3-gcc15-opcache/bench-asm-1024.log
+ESP32-C3 (asm),1024,shared,4,11463010822,12094500433,11632618066,160,data/raw/c3-gcc15-opcache/bench-asm-1024.log
+ESP32-C3 (asm),2048,keygen,2,38731934266,42969868465,40850901365,160,data/raw/c3-gcc15-opcache/bench-asm-2048.log
+ESP32-C3 (asm),2048,shared,2,46845202187,50975875667,48910538927,160,data/raw/c3-gcc15-opcache/bench-asm-2048.log
+ESP32-C3 (asm),511,keygen,10,2620551916,2854473339,2717711734,160,data/raw/c3-asm-gcc15/bench-asm-511.log
+ESP32-C3 (asm),511,shared,10,2728430655,2827884202,2780985795,160,data/raw/c3-asm-gcc15/bench-asm-511.log
+ESP32-C3 (asm),512,keygen,10,3778628003,3940806127,3850320037,160,data/raw/c3-asm-gcc15/bench-asm-512.log
+ESP32-C3 (asm),512,shared,10,3823646098,4258912934,3928401375,160,data/raw/c3-asm-gcc15/bench-asm-512.log
+ESP32-C3 (RSA accel.),1024,keygen,4,3399402657,3580654605,3523479480,160,data/raw/c3/bench-hw-1024.log
+ESP32-C3 (RSA accel.),1024,shared,4,3677125807,3868226712,3728916961,160,data/raw/c3/bench-hw-1024.log
+ESP32-C3 (RSA accel.),2048,keygen,2,9640229830,10636474230,10138352030,160,data/raw/c3/bench-hw-2048.log
+ESP32-C3 (RSA accel.),2048,shared,2,11571920372,12543095152,12057507762,160,data/raw/c3/bench-hw-2048.log
+ESP32-C3 (RSA accel.),511,keygen,10,1048519935,1138612819,1085830159,160,data/raw/c3/bench-hw-511.log
+ESP32-C3 (RSA accel.),511,shared,10,1090635309,1129162801,1110730934,160,data/raw/c3/bench-hw-511.log
+ESP32-C3 (RSA accel.),512,keygen,10,1508027372,1569727080,1535367376,160,data/raw/c3/bench-hw-512.log
+ESP32-C3 (RSA accel.),512,shared,10,1526041501,1692788254,1566155350,160,data/raw/c3/bench-hw-512.log
+"ESP32-C3 (RSA accel., 3-input)",1024,keygen,4,2489255844,2615387164,2575118572,160,data/raw/c3-resident-y/bench-hw-1024.log
+"ESP32-C3 (RSA accel., 3-input)",1024,shared,4,2674370632,2805775009,2710192671,160,data/raw/c3-resident-y/bench-hw-1024.log
+"ESP32-C3 (RSA accel., 3-input)",2048,keygen,2,7191108329,7881108341,7536108335,160,data/raw/c3-resident-y/bench-hw-2048.log
+"ESP32-C3 (RSA accel., 3-input)",2048,shared,2,8486639961,9159599609,8823119785,160,data/raw/c3-resident-y/bench-hw-2048.log
+"ESP32-C3 (RSA accel., 3-input)",511,keygen,10,777184184,839982144,802957654,160,data/raw/c3-resident-y/bench-hw-511.log
+"ESP32-C3 (RSA accel., 3-input)",511,shared,10,805355209,832013071,819172366,160,data/raw/c3-resident-y/bench-hw-511.log
+"ESP32-C3 (RSA accel., 3-input)",512,keygen,10,1115174639,1157897119,1134049437,160,data/raw/c3-resident-y/bench-hw-512.log
+"ESP32-C3 (RSA accel., 3-input)",512,shared,10,1126765240,1242658519,1154508215,160,data/raw/c3-resident-y/bench-hw-512.log

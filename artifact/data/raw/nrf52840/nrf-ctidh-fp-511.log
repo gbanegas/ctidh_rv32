@@ -1,0 +1,46 @@
+# FIT IoT-LAB Saclay, nrf52840dk-10, experiment 459207, 2026-11-20 (nrf-ctidh-fp-511.elf @ 21083b3; capture started after the first lines)
+fp correctness (2000 random + edge cases): OK
+fp_mul3    1687691 ticks / 200
+fp_sq1     1690696 ticks / 200
+fp_add3    148484 ticks / 200
+fp_sub3    96277 ticks / 200
+fp_cswap   58674 ticks / 200
+fp_inv     20426251 ticks / 4
+fp_sqrt    20364104 ticks / 4
+ct fp_mul3 zero   n=399 min 8461
+ct fp_mul3 zero   max 8461
+ct fp_mul3 zero   mean x100 846100
+ct fp_mul3 one    n=400 min 8461
+ct fp_mul3 one    max 8489
+ct fp_mul3 one    mean x100 846107
+ct fp_mul3 p-1    n=390 min 8461
+ct fp_mul3 p-1    max 8461
+ct fp_mul3 p-1    mean x100 846100
+ct fp_mul3 fixed  n=413 min 8461
+ct fp_mul3 fixed  max 8461
+ct fp_mul3 fixed  mean x100 846100
+ct fp_mul3 random n=398 min 8461
+ct fp_mul3 random max 8461
+ct fp_mul3 random mean x100 846100
+action stack: 34848 bytes (painted 258808)
+action     2839787280 ticks
+action ops: mulsq 300060
+            sq    77850
+            addsub 337491
+ct fp_sq2 zero   n=403 min 8477
+ct fp_sq2 zero   max 8477
+ct fp_sq2 zero   mean x100 847700
+ct fp_sq2 one    n=373 min 8477
+ct fp_sq2 one    max 8477
+ct fp_sq2 one    mean x100 847700
+ct fp_sq2 p-1    n=406 min 8477
+ct fp_sq2 p-1    max 8477
+ct fp_sq2 p-1    mean x100 847700
+ct fp_sq2 fixed  n=445 min 8477
+ct fp_sq2 fixed  max 8498
+ct fp_sq2 fixed  mean x100 847704
+ct fp_sq2 random n=373 min 8477
+ct fp_sq2 random max 8477
+ct fp_sq2 random mean x100 847700
+RESULT: PASS
+============================

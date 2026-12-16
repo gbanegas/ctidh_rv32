@@ -1,0 +1,61 @@
+# FIT IoT-LAB Saclay, nrf52840dk-10, experiment 459207, 2026-11-20 (nrf-cc310-bench.elf @ 21083b3)
+cpu: 64 MHz (hfxo 1, icache 1)
+==========================
+CC310 RSA-primitive squaring benchmark
+SaSi_LibInit rc=0
+modulus 512 bits (timing only, not a multiple of p)
+cc310 512 pub_e2 build err=0x00f00405
+cc310 512 priv_d2 build err=0x00000000
+cc310 512 priv_d2 correct ok=8/8
+cc310 512 priv_d2 cycles/call avg=21753 min=21751 max=21804
+cc310 512 priv_d2 ct zero n=227 min=21699 max=21699 mean_x100=2169900
+cc310 512 priv_d2 ct one n=250 min=21699 max=21699 mean_x100=2169900
+cc310 512 priv_d2 ct M-1 n=250 min=21699 max=21723 mean_x100=2169909
+cc310 512 priv_d2 ct fixed n=252 min=21699 max=21699 mean_x100=2169900
+cc310 512 priv_d2 ct random n=271 min=21699 max=21699 mean_x100=2169900
+cc310 512 pub_e3 build err=0x00000000
+cc310 512 pub_e3 correct ok=8/8
+cc310 512 pub_e3 cycles/call avg=22401 min=22399 max=22486
+cc310 512 pub_e3 ct zero n=265 min=22374 max=22374 mean_x100=2237400
+cc310 512 pub_e3 ct one n=246 min=22374 max=22374 mean_x100=2237400
+cc310 512 pub_e3 ct M-1 n=264 min=22374 max=22374 mean_x100=2237400
+cc310 512 pub_e3 ct fixed n=224 min=22374 max=22395 mean_x100=2237409
+cc310 512 pub_e3 ct random n=251 min=22374 max=22374 mean_x100=2237400
+modulus 1024 bits = k*p, k=9
+cc310 1024 pub_e2 build err=0x00f00405
+cc310 1024 priv_d2 build err=0x00000000
+cc310 1024 priv_d2 correct ok=8/8
+cc310 1024 priv_d2 cycles/call avg=28202 min=28200 max=28253
+cc310 1024 priv_d2 ct zero n=242 min=28148 max=28148 mean_x100=2814800
+cc310 1024 priv_d2 ct one n=259 min=28148 max=28172 mean_x100=2814809
+cc310 1024 priv_d2 ct M-1 n=250 min=28148 max=28148 mean_x100=2814800
+cc310 1024 priv_d2 ct fixed n=256 min=28148 max=28148 mean_x100=2814800
+cc310 1024 priv_d2 ct random n=243 min=28148 max=28148 mean_x100=2814800
+cc310 1024 pub_e3 build err=0x00000000
+cc310 1024 pub_e3 correct ok=8/8
+cc310 1024 pub_e3 cycles/call avg=30551 min=30549 max=30636
+cc310 1024 pub_e3 ct zero n=243 min=30524 max=30524 mean_x100=3052400
+cc310 1024 pub_e3 ct one n=265 min=30524 max=30545 mean_x100=3052407
+cc310 1024 pub_e3 ct M-1 n=241 min=30524 max=30524 mean_x100=3052400
+cc310 1024 pub_e3 ct fixed n=252 min=30524 max=30524 mean_x100=3052400
+cc310 1024 pub_e3 ct random n=249 min=30524 max=30524 mean_x100=3052400
+modulus 2048 bits = k*p, k=3
+cc310 2048 pub_e2 build err=0x00f00405
+cc310 2048 priv_d2 build err=0x00000000
+cc310 2048 priv_d2 correct ok=8/8
+cc310 2048 priv_d2 cycles/call avg=38724 min=38722 max=38775
+cc310 2048 priv_d2 ct zero n=254 min=38670 max=38670 mean_x100=3867000
+cc310 2048 priv_d2 ct one n=226 min=38670 max=38670 mean_x100=3867000
+cc310 2048 priv_d2 ct M-1 n=243 min=38670 max=38670 mean_x100=3867000
+cc310 2048 priv_d2 ct fixed n=268 min=38670 max=38670 mean_x100=3867000
+cc310 2048 priv_d2 ct random n=259 min=38670 max=38694 mean_x100=3867009
+cc310 2048 pub_e3 build err=0x00000000
+cc310 2048 pub_e3 correct ok=8/8
+cc310 2048 pub_e3 cycles/call avg=47553 min=47551 max=47638
+cc310 2048 pub_e3 ct zero n=274 min=47526 max=47526 mean_x100=4752600
+cc310 2048 pub_e3 ct one n=253 min=47526 max=47526 mean_x100=4752600
+cc310 2048 pub_e3 ct M-1 n=242 min=47526 max=47526 mean_x100=4752600
+cc310 2048 pub_e3 ct fixed n=252 min=47526 max=47526 mean_x100=4752600
+cc310 2048 pub_e3 ct random n=229 min=47526 max=47547 mean_x100=4752609
+RESULT: DONE
+==========================

@@ -1,0 +1,35 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0x6d84
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+BENCH: ML-KEM-768
+iterations: 10
+keygen_min: 10336529
+keygen_max: 10525438
+keygen_avg: 10355670
+enc_min:    10844856
+enc_max:    11042003
+enc_avg:    10868120
+dec_min:    11140977
+dec_max:    11329908
+dec_avg:    11160127
+stack_remaining: 344928
+BENCH_DONE
+
+========== [PASS] ==========úESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40383d6e
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0x6d84
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+BENCH: ML-KEM-768
+iterations: 10

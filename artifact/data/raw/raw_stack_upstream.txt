@@ -1,0 +1,12 @@
+upstream 511: action stack: 122960 bytes (painted 1048576)
+upstream 511: action ops: mulsq 312110
+upstream 511: RESULT: PASS
+upstream 512: action stack: 122864 bytes (painted 1048576)
+upstream 512: action ops: mulsq 439983
+upstream 512: RESULT: PASS
+upstream 1024: action stack: 289584 bytes (painted 1048576)
+upstream 1024: action ops: mulsq 366747
+upstream 1024: RESULT: PASS
+upstream 2048: action stack: 1010048 bytes (painted 1048576)
+upstream 2048: action ops: mulsq 354354
+upstream 2048: RESULT: PASS

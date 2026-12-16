@@ -1,0 +1,45 @@
+€xESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0xe8d0
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+============================
+SCHEME:  CTIDH-512
+PK bytes:  64
+SK bytes:  74
+SS bytes:  64
+---
+iter 0: keygen OK  shared OK  match OK
+  keygen cycles: 1118528153
+  shared cycles: 1131805495
+  pk_a: abe8317559a7141fe2258b9ee9740368cf3d4fa45dee592f1c3b0fb8c5af85f43ab284d666c5333d8b053245354246085de6d0fe5143f66642ef01ceaae72028
+  ss:   d9d4069ce327515532ca821a3c0ef16710573dae319d6da9b61688762c6829db1b598a8d1aace2dfc63ee26a470b5b5494096fab28e30c808e9015320ea2b61f
+iter 1: keygen OK  shared OK  match OK
+  keygen cycles: 1117116119
+  shared cycles: 1126716781
+VALIDATE: OK
+---
+stack_remaining: 317472
+RESULT: PASS
+============================
+
+========== [PASS] ==========úESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038b4a0
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0xe8d0
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+============================
+SCHEME:  CTIDH-512
+PK bytes:  64
+SK bytes:  74
+SS bytes:  64
+---

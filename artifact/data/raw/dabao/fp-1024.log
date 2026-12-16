@@ -1,0 +1,91 @@
+============================
+CTIDH fp test: BITS=1024, 32 limbs
+fp backend: RV32 assembly
+fp correctness (1000 random + edge cases): OK
+fp_mul3    4671133 ticks / 200
+fp_sq1     3783612 ticks / 200
+fp_add3    185458 ticks / 200
+fp_sub3    139738 ticks / 200
+fp_cswap   67884 ticks / 200
+fp_inv     92988165 ticks / 4
+fp_sqrt    92918462 ticks / 4
+ct fp_mul3 zero   n=944 min 23372
+ct fp_mul3 zero   max 23541
+ct fp_mul3 zero   mean x100 2337217
+ct fp_mul3 zero   sum 22063337
+ct fp_mul3 zero   sumsq 515668290793
+ct fp_mul3 one    n=1047 min 23372
+ct fp_mul3 one    max 24399
+ct fp_mul3 one    mean x100 2337298
+ct fp_mul3 one    sum 24471511
+ct fp_mul3 one    sumsq 571973212865
+ct fp_mul3 p-1    n=1032 min 23372
+ct fp_mul3 p-1    max 23517
+ct fp_mul3 p-1    mean x100 2337214
+ct fp_mul3 p-1    sum 24120049
+ct fp_mul3 p-1    sumsq 563737195193
+ct fp_mul3 fixed  n=970 min 23372
+ct fp_mul3 fixed  max 23372
+ct fp_mul3 fixed  mean x100 2337200
+ct fp_mul3 fixed  sum 22670840
+ct fp_mul3 fixed  sumsq 529862872480
+ct fp_mul3 random n=998 min 23372
+ct fp_mul3 random max 23372
+ct fp_mul3 random mean x100 2337200
+ct fp_mul3 random sum 23325256
+ct fp_mul3 random sumsq 545157883232
+ct fp_mul3 small  n=1017 min 23372
+ct fp_mul3 small  max 23541
+ct fp_mul3 small  mean x100 2337216
+ct fp_mul3 small  sum 23769493
+ct fp_mul3 small  sumsq 555544568825
+ct fp_mul3 low    n=992 min 23372
+ct fp_mul3 low    max 23372
+ct fp_mul3 low    mean x100 2337200
+ct fp_mul3 low    sum 23185024
+ct fp_mul3 low    sumsq 541880380928
+action stack: 77024 bytes (painted 1048576)
+action     9644008864 ticks
+action ops: mulsq 386239
+            sq    92212
+            addsub 495664
+ct fp_sq2 zero   n=1010 min 18926
+ct fp_sq2 zero   max 19018
+ct fp_sq2 zero   mean x100 1892609
+ct fp_sq2 zero   sum 19115352
+ct fp_sq2 zero   sumsq 361778901608
+ct fp_sq2 one    n=951 min 18926
+ct fp_sq2 one    max 19460
+ct fp_sq2 one    mean x100 1892656
+ct fp_sq2 one    sum 17999160
+ct fp_sq2 one    sumsq 340662493800
+ct fp_sq2 p-1    n=1008 min 18926
+ct fp_sq2 p-1    max 18926
+ct fp_sq2 p-1    mean x100 1892600
+ct fp_sq2 p-1    sum 19077408
+ct fp_sq2 p-1    sumsq 361059023808
+ct fp_sq2 fixed  n=1022 min 18926
+ct fp_sq2 fixed  max 19053
+ct fp_sq2 fixed  mean x100 1892612
+ct fp_sq2 fixed  sum 19342499
+ct fp_sq2 fixed  sumsq 366078555805
+ct fp_sq2 random n=969 min 18926
+ct fp_sq2 random max 18926
+ct fp_sq2 random mean x100 1892600
+ct fp_sq2 random sum 18339294
+ct fp_sq2 random sumsq 347089478244
+ct fp_sq2 small  n=1011 min 18926
+ct fp_sq2 small  max 20577
+ct fp_sq2 small  mean x100 1892763
+ct fp_sq2 small  sum 19135837
+ct fp_sq2 small  sumsq 362198823689
+ct fp_sq2 low    n=1029 min 18926
+ct fp_sq2 low    max 18926
+ct fp_sq2 low    mean x100 1892600
+ct fp_sq2 low    sum 19474854
+ct fp_sq2 low    sumsq 368581086804
+RESULT: PASS
+============================
+
+========== [PASS] ==========
+

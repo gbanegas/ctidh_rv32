@@ -1,0 +1,16 @@
+nike 511:   keygen cycles: 17159840
+nike 511:   shared cycles: 17468613
+nike 511:   keygen cycles: 16182787
+nike 511:   shared cycles: 17356434
+nike 511: RESULT: PASS
+nike 512:   keygen cycles: 23492609
+nike 512:   shared cycles: 23810333
+nike 512:   keygen cycles: 23463692
+nike 512:   shared cycles: 23696856
+nike 512: RESULT: PASS
+nike 1024:   keygen cycles: 74031891
+nike 1024:   shared cycles: 83920367
+nike 1024: RESULT: PASS
+nike 2048:   keygen cycles: 256821903
+nike 2048:   shared cycles: 309241092
+nike 2048: RESULT: PASS

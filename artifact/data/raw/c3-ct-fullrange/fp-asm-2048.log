@@ -1,0 +1,150 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0x21fdc
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+============================
+CTIDH fp test: BITS=2048, 64 limbs
+fp backend: RV32 assembly
+fp correctness (500 random + edge cases): OK
+fp_mul3    21969733 ticks / 200
+fp_mul4    43943148 ticks / 200
+fp_sq1     18044134 ticks / 200
+fp_add3    447150 ticks / 200
+fp_sub3    338350 ticks / 200
+fp_cswap   170150 ticks / 200
+fp_inv     875940769 ticks / 4
+fp_sqrt    875146693 ticks / 4
+ct fp_mul3 samples 7000 elapsed 909763768
+ct fp_mul3 zero   n=995 min 109844
+ct fp_mul3 zero   max 109844
+ct fp_mul3 zero   mean x100 10984400
+ct fp_mul3 zero   sum 109294780
+ct fp_mul3 zero   sumsq 12005375814320
+ct fp_mul3 one    n=955 min 109844
+ct fp_mul3 one    max 109844
+ct fp_mul3 one    mean x100 10984400
+ct fp_mul3 one    sum 104901020
+ct fp_mul3 one    sumsq 11522747640880
+ct fp_mul3 p-1    n=1062 min 109844
+ct fp_mul3 p-1    max 109844
+ct fp_mul3 p-1    mean x100 10984400
+ct fp_mul3 p-1    sum 116654328
+ct fp_mul3 p-1    sumsq 12813778004832
+ct fp_mul3 fixed  n=963 min 109844
+ct fp_mul3 fixed  max 109844
+ct fp_mul3 fixed  mean x100 10984400
+ct fp_mul3 fixed  sum 105779772
+ct fp_mul3 fixed  sumsq 11619273275568
+ct fp_mul3 random n=995 min 109844
+ct fp_mul3 random max 109844
+ct fp_mul3 random mean x100 10984400
+ct fp_mul3 random sum 109294780
+ct fp_mul3 random sumsq 12005375814320
+ct fp_mul3 small  n=963 min 109844
+ct fp_mul3 small  max 109844
+ct fp_mul3 small  mean x100 10984400
+ct fp_mul3 small  sum 105779772
+ct fp_mul3 small  sumsq 11619273275568
+ct fp_mul3 low    n=1067 min 109844
+ct fp_mul3 low    max 109844
+ct fp_mul3 low    mean x100 10984400
+ct fp_mul3 low    sum 117203548
+ct fp_mul3 low    sumsq 12874106526512
+action stack: 194864 bytes (painted 228976)
+action     38732396379 ticks
+action ops: mulsq 354354
+            sq    77275
+            addsub 517293
+ct fp_sq2 samples 7000 elapsed 772399243
+ct fp_sq2 zero   n=948 min 90217
+ct fp_sq2 zero   max 90217
+ct fp_sq2 zero   mean x100 9021700
+ct fp_sq2 zero   sum 85525716
+ct fp_sq2 zero   sumsq 7715873520372
+ct fp_sq2 one    n=1050 min 90217
+ct fp_sq2 one    max 90217
+ct fp_sq2 one    mean x100 9021700
+ct fp_sq2 one    sum 94727850
+ct fp_sq2 one    sumsq 8546062443450
+ct fp_sq2 p-1    n=1027 min 90217
+ct fp_sq2 p-1    max 90217
+ct fp_sq2 p-1    mean x100 9021700
+ct fp_sq2 p-1    sum 92652859
+ct fp_sq2 p-1    sumsq 8358862980403
+ct fp_sq2 fixed  n=1013 min 90217
+ct fp_sq2 fixed  max 90217
+ct fp_sq2 fixed  mean x100 9021700
+ct fp_sq2 fixed  sum 91389821
+ct fp_sq2 fixed  sumsq 8244915481157
+ct fp_sq2 random n=1019 min 90217
+ct fp_sq2 random max 90217
+ct fp_sq2 random mean x100 9021700
+ct fp_sq2 random sum 91931123
+ct fp_sq2 random sumsq 8293750123691
+ct fp_sq2 small  n=1007 min 90217
+ct fp_sq2 small  max 90217
+ct fp_sq2 small  mean x100 9021700
+ct fp_sq2 small  sum 90848519
+ct fp_sq2 small  sumsq 8196080838623
+ct fp_sq2 low    n=936 min 90217
+ct fp_sq2 low    max 90217
+ct fp_sq2 low    mean x100 9021700
+ct fp_sq2 low    sum 84443112
+ct fp_sq2 low    sumsq 7618204235304
+ct fp_mul4 samples 7000 elapsed 1679323779
+ct fp_mul4 zero   n=991 min 219715
+ct fp_mul4 zero   max 219715
+ct fp_mul4 zero   mean x100 21971500
+ct fp_mul4 zero   sum 217737565
+ct fp_mul4 zero   sumsq 47840209093975
+ct fp_mul4 one    n=992 min 219715
+ct fp_mul4 one    max 219715
+ct fp_mul4 one    mean x100 21971500
+ct fp_mul4 one    sum 217957280
+ct fp_mul4 one    sumsq 47888483775200
+ct fp_mul4 p-1    n=1013 min 219715
+ct fp_mul4 p-1    max 219715
+ct fp_mul4 p-1    mean x100 21971500
+ct fp_mul4 p-1    sum 222571295
+ct fp_mul4 p-1    sumsq 48902252080925
+ct fp_mul4 fixed  n=990 min 219715
+ct fp_mul4 fixed  max 219715
+ct fp_mul4 fixed  mean x100 21971500
+ct fp_mul4 fixed  sum 217517850
+ct fp_mul4 fixed  sumsq 47791934412750
+ct fp_mul4 random n=1019 min 219715
+ct fp_mul4 random max 219715
+ct fp_mul4 random mean x100 21971500
+ct fp_mul4 random sum 223889585
+ct fp_mul4 random sumsq 49191900168275
+ct fp_mul4 small  n=1011 min 219715
+ct fp_mul4 small  max 219715
+ct fp_mul4 small  mean x100 21971500
+ct fp_mul4 small  sum 222131865
+ct fp_mul4 small  sumsq 48805702718475
+ct fp_mul4 low    n=984 min 219715
+ct fp_mul4 low    max 219715
+ct fp_mul4 low    mean x100 21971500
+ct fp_mul4 low    sum 216199560
+ct fp_mul4 low    sumsq 47502286325400
+RESULT: PASS
+============================
+
+========== [PASS] ==========úESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4039d740
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0x21fdc
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+============================
+CTIDH fp test: BITS=2048, 64 limbs
+fp backend: RV32 assembly

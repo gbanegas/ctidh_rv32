@@ -1,0 +1,143 @@
+€xESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0x51ec
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+============================
+RSA accelerator phases: BITS=511, 16 limbs
+ph samples 2000 limbs 16
+ph csr    min 1 mean 1.00 max 1
+ph write  min 639 mean 639.00 max 640
+ph start  min 17 mean 17.00 max 17
+ph wait   min 1251 mean 1251.00 max 1251
+ph read   min 206 mean 206.00 max 206
+ph total  min 2113 mean 2113.00 max 2114
+ph polls  min 88 mean 88.00 max 88
+lat 1239
+ov add k 0 alone 31 during 40 start_to_done 1242
+ov add k 1 alone 544 during 553 start_to_done 1244
+ov add k 2 alone 1057 during 1066 start_to_done 1248
+ov add k 3 alone 1570 during 1579 start_to_done 1590
+ov add k 4 alone 2083 during 2092 start_to_done 2104
+ov alu k 0 alone 17 during 26 start_to_done 1248
+ov alu k 31 alone 296 during 305 start_to_done 1246
+ov alu k 62 alone 575 during 584 start_to_done 1246
+ov alu k 93 alone 854 during 863 start_to_done 1244
+ov alu k 124 alone 1133 during 1142 start_to_done 1244
+ov alu k 155 alone 1412 during 1421 start_to_done 1432
+ov alu k 186 alone 1691 during 1700 start_to_done 1712
+ov alu k 217 alone 1970 during 1979 start_to_done 1990
+ov alu k 248 alone 2249 during 2258 start_to_done 2270
+ov alu k 279 alone 2528 during 2537 start_to_done 2548
+ov alu k 310 alone 2807 during 2816 start_to_done 2828
+ov alu k 341 alone 3086 during 3095 start_to_done 3106
+ov alu k 372 alone 3365 during 3374 start_to_done 3386
+ov alu k 403 alone 3644 during 3653 start_to_done 3664
+ov alu k 434 alone 3923 during 3932 start_to_done 3944
+win X d 0 write_end 277 old 16 new 0 other 0
+win X d 39 write_end 313 old 16 new 0 other 0
+win X d 78 write_end 349 old 16 new 0 other 0
+win X d 117 write_end 391 old 16 new 0 other 0
+win X d 156 write_end 427 old 16 new 0 other 0
+win X d 195 write_end 469 old 16 new 0 other 0
+win X d 234 write_end 505 old 16 new 0 other 0
+win X d 273 write_end 547 old 16 new 0 other 0
+win X d 312 write_end 583 old 16 new 0 other 0
+win X d 351 write_end 625 old 16 new 0 other 0
+win X d 390 write_end 661 old 16 new 0 other 0
+win X d 429 write_end 703 old 16 new 0 other 0
+win X d 468 write_end 739 old 16 new 0 other 0
+win X d 507 write_end 781 old 16 new 0 other 0
+win X d 546 write_end 817 old 16 new 0 other 0
+win X d 585 write_end 859 old 16 new 0 other 0
+win X d 624 write_end 895 old 16 new 0 other 0
+win X d 663 write_end 937 old 16 new 0 other 0
+win X d 702 write_end 973 old 16 new 0 other 0
+win X d 741 write_end 1015 old 16 new 0 other 0
+win X d 780 write_end 1051 old 16 new 0 other 0
+win X d 819 write_end 1093 old 16 new 0 other 0
+win X d 858 write_end 1129 old 16 new 0 other 0
+win X d 897 write_end 1171 old 16 new 0 other 0
+win X d 936 write_end 1207 old 16 new 0 other 0
+win X d 975 write_end 1249 old 16 new 0 other 0
+win X d 1014 write_end 1285 old 16 new 0 other 0
+win X d 1053 write_end 1327 old 16 new 0 other 0
+win X d 1092 write_end 1363 old 16 new 0 other 0
+win X d 1131 write_end 1405 old 16 new 0 other 0
+win X d 1170 write_end 1441 old 16 new 0 other 0
+win X d 1209 write_end 1483 old 16 new 0 other 0
+win X d 1248 write_end 1519 old 16 new 0 other 0
+win Y d 0 write_end 277 old 16 new 0 other 0
+win Y d 39 write_end 313 old 16 new 0 other 0
+win Y d 78 write_end 349 old 16 new 0 other 0
+win Y d 117 write_end 391 old 16 new 0 other 0
+win Y d 156 write_end 427 old 16 new 0 other 0
+win Y d 195 write_end 469 old 16 new 0 other 0
+win Y d 234 write_end 505 old 16 new 0 other 0
+win Y d 273 write_end 547 old 16 new 0 other 0
+win Y d 312 write_end 583 old 16 new 0 other 0
+win Y d 351 write_end 625 old 16 new 0 other 0
+win Y d 390 write_end 661 old 16 new 0 other 0
+win Y d 429 write_end 703 old 16 new 0 other 0
+win Y d 468 write_end 739 old 16 new 0 other 0
+win Y d 507 write_end 781 old 16 new 0 other 0
+win Y d 546 write_end 817 old 16 new 0 other 0
+win Y d 585 write_end 859 old 16 new 0 other 0
+win Y d 624 write_end 895 old 16 new 0 other 0
+win Y d 663 write_end 937 old 16 new 0 other 0
+win Y d 702 write_end 973 old 16 new 0 other 0
+win Y d 741 write_end 1015 old 16 new 0 other 0
+win Y d 780 write_end 1051 old 16 new 0 other 0
+win Y d 819 write_end 1093 old 16 new 0 other 0
+win Y d 858 write_end 1129 old 16 new 0 other 0
+win Y d 897 write_end 1171 old 16 new 0 other 0
+win Y d 936 write_end 1207 old 16 new 0 other 0
+win Y d 975 write_end 1249 old 16 new 0 other 0
+win Y d 1014 write_end 1285 old 16 new 0 other 0
+win Y d 1053 write_end 1327 old 16 new 0 other 0
+win Y d 1092 write_end 1363 old 16 new 0 other 0
+win Y d 1131 write_end 1405 old 16 new 0 other 0
+win Y d 1170 write_end 1441 old 16 new 0 other 0
+win Y d 1209 write_end 1483 old 16 new 0 other 0
+win Y d 1248 write_end 1519 old 16 new 0 other 0
+win Z d 0 write_end 277 old 16 new 0 other 0
+win Z d 39 write_end 313 old 16 new 0 other 0
+win Z d 78 write_end 349 old 16 new 0 other 0
+win Z d 117 write_end 391 old 16 new 0 other 0
+win Z d 156 write_end 427 old 16 new 0 other 0
+win Z d 195 write_end 469 old 16 new 0 other 0
+win Z d 234 write_end 505 old 16 new 0 other 0
+win Z d 273 write_end 547 old 16 new 0 other 0
+win Z d 312 write_end 583 old 16 new 0 other 0
+win Z d 351 write_end 625 old 16 new 0 other 0
+win Z d 390 write_end 661 old 16 new 0 other 0
+win Z d 429 write_end 703 old 16 new 0 other 0
+win Z d 468 write_end 739 old 16 new 0 other 0
+win Z d 507 write_end 781 old 16 new 0 other 0
+win Z d 546 write_end 817 old 16 new 0 other 0
+win Z d 585 write_end 859 old 16 new 0 other 0
+win Z d 624 write_end 895 old 16 new 0 other 0
+win Z d 663 write_end 937 old 16 new 0 other 0
+win Z d 702 write_end 973 old 16 new 0 other 0
+win Z d 741 write_end 1015 old 16 new 0 other 0
+win Z d 780 write_end 1051 old 16 new 0 other 0
+win Z d 819 write_end 1093 old 16 new 0 other 0
+win Z d 858 write_end 1129 old 16 new 0 other 0
+win Z d 897 write_end 1171 old 16 new 0 other 0
+win Z d 936 write_end 1207 old 16 new 0 other 0
+win Z d 975 write_end 1249 old 0 new 0 other 16
+win Z d 1014 write_end 1285 old 0 new 0 other 16
+win Z d 1053 write_end 1327 old 0 new 0 other 16
+win Z d 1092 write_end 1363 old 0 new 0 other 16
+win Z d 1131 write_end 1405 old 0 new 0 other 16
+win Z d 1170 write_end 1441 old 0 new 0 other 16
+win Z d 1209 write_end 1483 old 0 new 0 other 16
+win Z d 1248 write_end 1519 old 0 new 0 other 16
+rb runs 64 result_from_old 64 memory_holds_new 0 memory_holds_old 64
+var per_call std 2160 resident_y 1934
+checked products wrong: 0
+RESULT: PASS

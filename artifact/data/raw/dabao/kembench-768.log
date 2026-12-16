@@ -1,0 +1,14 @@
+BENCH: ML-KEM-768
+iterations: 10
+keygen_min: 9881794
+keygen_max: 10061074
+keygen_avg: 9901843
+enc_min:    10322459
+enc_max:    10510778
+enc_avg:    10345764
+dec_min:    10636954
+dec_max:    10816748
+dec_avg:    10656128
+stack_remaining: 2091808
+BENCH_DONE
+========== [PASS] ==========

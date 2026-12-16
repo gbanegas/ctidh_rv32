@@ -1,0 +1,350 @@
+€xESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0xf42c
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+============================
+CTIDH fp test: BITS=511, 16 limbs
+fp backend: RSA accelerator (mul/sq), RV32 assembly (rest)
+fp correctness (2000 random + edge cases): OK
+fp_mul3    398949 ticks / 200
+fp_mul4    436134 ticks / 200
+fp_sq1     400011 ticks / 200
+fp_add3    100350 ticks / 200
+fp_sub3    77134 ticks / 200
+fp_cswap   45350 ticks / 200
+fp_inv     4856957 ticks / 4
+fp_sqrt    4839278 ticks / 4
+ct fp_mul3 samples 7000 elapsed 42282673
+ct fp_mul3 zero   n=999 min 1990
+ct fp_mul3 zero   max 1991
+ct fp_mul3 zero   mean x100 199001
+ct fp_mul3 zero   sum 1988025
+ct fp_mul3 zero   sumsq 3956199615
+ct fp_mul3 one    n=1026 min 1990
+ct fp_mul3 one    max 1991
+ct fp_mul3 one    mean x100 199001
+ct fp_mul3 one    sum 2041751
+ct fp_mul3 one    sumsq 4063106391
+ct fp_mul3 p-1    n=1013 min 1990
+ct fp_mul3 p-1    max 1991
+ct fp_mul3 p-1    mean x100 199001
+ct fp_mul3 p-1    sum 2015885
+ct fp_mul3 p-1    sumsq 4011641015
+ct fp_mul3 fixed  n=992 min 1990
+ct fp_mul3 fixed  max 1991
+ct fp_mul3 fixed  mean x100 199001
+ct fp_mul3 fixed  sum 1974094
+ct fp_mul3 fixed  sumsq 3928474934
+ct fp_mul3 random n=1037 min 1990
+ct fp_mul3 random max 1991
+ct fp_mul3 random mean x100 199001
+ct fp_mul3 random sum 2063646
+ct fp_mul3 random sumsq 4106687396
+ct fp_mul3 small  n=952 min 1990
+ct fp_mul3 small  max 1991
+ct fp_mul3 small  mean x100 199001
+ct fp_mul3 small  sum 1894497
+ct fp_mul3 small  sumsq 3770082877
+ct fp_mul3 low    n=981 min 1990
+ct fp_mul3 low    max 1991
+ct fp_mul3 low    mean x100 199001
+ct fp_mul3 low    sum 1952209
+ct fp_mul3 low    sumsq 3884933739
+action stack: 34724 bytes (painted 311536)
+action     797443619 ticks
+action ops: mulsq 242105
+            sq    24158
+            addsub 348033
+ct fp_sq2 samples 7000 elapsed 42338833
+ct fp_sq2 zero   n=982 min 1993
+ct fp_sq2 zero   max 1994
+ct fp_sq2 zero   mean x100 199398
+ct fp_sq2 zero   sum 1958092
+ct fp_sq2 zero   sumsq 3904403560
+ct fp_sq2 one    n=1017 min 1993
+ct fp_sq2 one    max 1994
+ct fp_sq2 one    mean x100 199398
+ct fp_sq2 one    sum 2027882
+ct fp_sq2 one    sumsq 4043564820
+ct fp_sq2 p-1    n=997 min 1993
+ct fp_sq2 p-1    max 1994
+ct fp_sq2 p-1    mean x100 199397
+ct fp_sq2 p-1    sum 1987992
+ct fp_sq2 p-1    sumsq 3964004230
+ct fp_sq2 fixed  n=992 min 1993
+ct fp_sq2 fixed  max 1994
+ct fp_sq2 fixed  mean x100 199398
+ct fp_sq2 fixed  sum 1978030
+ct fp_sq2 fixed  sumsq 3944155946
+ct fp_sq2 random n=987 min 1993
+ct fp_sq2 random max 1994
+ct fp_sq2 random mean x100 199398
+ct fp_sq2 random sum 1968065
+ct fp_sq2 random sumsq 3924295701
+ct fp_sq2 small  n=996 min 1993
+ct fp_sq2 small  max 1994
+ct fp_sq2 small  mean x100 199397
+ct fp_sq2 small  sum 1986003
+ct fp_sq2 small  sumsq 3960048129
+ct fp_sq2 low    n=1029 min 1993
+ct fp_sq2 low    max 1994
+ct fp_sq2 low    mean x100 199398
+ct fp_sq2 low    sum 2051808
+ct fp_sq2 low    sumsq 4091269278
+ct fp_mul4 samples 7000 elapsed 43654892
+ct fp_mul4 zero   n=1011 min 2180
+ct fp_mul4 zero   max 2181
+ct fp_mul4 zero   mean x100 218001
+ct fp_mul4 zero   sum 2203996
+ct fp_mul4 zero   sumsq 4804746176
+ct fp_mul4 one    n=965 min 2180
+ct fp_mul4 one    max 2181
+ct fp_mul4 one    mean x100 218001
+ct fp_mul4 one    sum 2103717
+ct fp_mul4 one    sumsq 4586140137
+ct fp_mul4 p-1    n=971 min 2180
+ct fp_mul4 p-1    max 2181
+ct fp_mul4 p-1    mean x100 218001
+ct fp_mul4 p-1    sum 2116799
+ct fp_mul4 p-1    sumsq 4614663259
+ct fp_mul4 fixed  n=972 min 2180
+ct fp_mul4 fixed  max 2181
+ct fp_mul4 fixed  mean x100 218001
+ct fp_mul4 fixed  sum 2118973
+ct fp_mul4 fixed  sumsq 4619389493
+ct fp_mul4 random n=1031 min 2180
+ct fp_mul4 random max 2181
+ct fp_mul4 random mean x100 218001
+ct fp_mul4 random sum 2247595
+ct fp_mul4 random sumsq 4899789815
+ct fp_mul4 small  n=1049 min 2180
+ct fp_mul4 small  max 2181
+ct fp_mul4 small  mean x100 218001
+ct fp_mul4 small  sum 2286837
+ct fp_mul4 small  sumsq 4985341737
+ct fp_mul4 low    n=1001 min 2180
+ct fp_mul4 low    max 2181
+ct fp_mul4 low    mean x100 218001
+ct fp_mul4 low    sum 2182197
+ct fp_mul4 low    sumsq 4757226537
+actct R 795650286 241595
+actct F 794940399 241346
+actct R 773949199 234322
+actct F 817012591 248608
+actct R 776154119 235020
+actct F 795190075 241368
+actct R 775859446 234896
+actct F 822661927 250511
+actct R 773303240 234176
+actct F 820815965 249944
+actct R 793569657 240850
+actct F 772087933 233713
+actct R 818487862 249319
+actct F 795883867 241591
+actct R 773055245 234060
+actct F 776318971 235094
+actct R 814214050 247919
+actct F 773977721 234400
+actct R 771226315 233503
+actct F 798400695 242371
+actct R 790949496 240153
+actct F 793626861 241014
+actct R 865016526 264520
+actct F 820642259 249870
+actct R 794411893 241229
+actct F 795550091 241656
+actct R 796670991 241843
+actct F 771873895 233679
+actct R 797123954 242150
+actct F 794164913 241107
+actct R 818080943 249040
+actct F 772685727 233953
+actct R 799422220 242789
+actct F 793703325 240909
+actct R 772069578 233747
+actct F 798260445 242470
+actct R 774327046 234464
+actct F 793616153 241070
+actct R 818911262 249374
+actct F 821323269 250018
+actct R 774737824 234626
+actct F 792909533 240777
+actct R 795204712 241442
+actct F 773621979 234227
+actct R 815695463 248357
+actct F 772720901 234001
+actct R 772003428 233713
+actct F 795045891 241411
+actct R 795814573 241753
+actct F 794166951 241214
+actct R 773943532 234288
+actct F 792097453 240659
+actct R 793282033 240919
+actct F 771323465 233473
+actct R 795707865 241603
+actct F 793261685 240845
+actct R 773589823 234219
+actct F 791763831 240463
+actct R 822045785 250350
+actct F 796150021 241672
+actct R 775925391 234961
+actct F 816443513 248559
+actct R 795824534 241599
+actct F 796368903 241751
+actct R 792664775 240799
+actct F 776037925 235020
+actct R 797466762 242096
+actct F 844719713 257863
+actct R 796353715 241736
+actct F 794624615 241201
+actct R 798518907 242420
+actct F 795567777 241569
+actct R 795575152 241440
+actct F 791960327 240546
+actct R 793921606 241151
+actct F 779648329 236079
+actct R 775273377 234754
+actct F 772612503 233967
+actct R 840506310 256484
+actct F 801587381 243341
+actct R 777060261 235230
+actct F 792536117 240616
+actct R 796756498 241974
+actct F 779348471 236014
+actct R 795354453 241596
+actct F 842472799 257081
+actct R 815124750 248258
+actct F 791746167 240451
+actct R 791876652 240480
+actct F 794091513 241181
+actct R 797463636 242153
+actct F 819957541 249753
+actct R 799297243 242641
+actct F 775996533 234977
+actct R 796250047 241752
+actct F 776338273 235128
+actct R 794435965 241159
+actct F 823971725 250851
+actct R 773872554 234300
+actct F 818947021 249435
+actct R 793091427 240777
+actct F 798549355 242538
+actct R 865528270 264857
+actct F 774506133 234515
+actct R 799413239 242685
+actct F 799004739 242610
+actct R 795656906 241590
+actct F 795478807 241694
+actct R 798677145 242504
+actct F 794386665 241254
+actct R 797154395 242026
+actct F 773483539 234190
+actct R 795612815 241539
+actct F 791852159 240535
+actct R 778132512 235647
+actct F 778040363 235562
+actct R 775271774 234733
+actct F 792716307 240682
+actct R 798313533 242376
+actct F 795302671 241513
+actct R 794166619 241120
+actct F 791819175 240467
+actct R 773525069 234176
+actct F 795389679 241492
+actct R 794477665 241261
+actct F 794397305 241107
+actct R 793851015 241045
+actct F 795764135 241572
+actct R 800793365 243130
+actct F 773941871 234399
+actct R 796465402 241840
+actct F 821189273 250030
+actct R 777343187 235440
+actct F 794492215 241302
+actct R 794530492 241261
+actct F 790215445 240021
+actct R 796052713 241705
+actct F 775050195 234687
+actct R 796151860 241723
+actct F 775814859 234896
+actct R 791343266 240244
+actct F 795209445 241463
+actct R 819477232 249448
+actct F 774842811 234574
+actct R 791983830 240503
+actct F 793758695 241114
+actct R 796562657 241933
+actct F 800459737 243071
+actct R 796254311 241766
+actct F 796454483 241776
+actct R 842503849 257143
+actct F 796306123 241770
+actct R 792844807 240780
+actct F 774442517 234450
+actct R 794270008 241184
+actct F 817333519 248846
+actct R 813972075 247834
+actct F 795959799 241711
+actct R 792874314 240871
+actct F 814805017 248094
+actct R 812534047 247473
+actct F 798118933 242289
+actct R 796840539 241936
+actct F 795704287 241591
+actct R 817979008 249040
+actct F 818018725 248951
+actct R 795000814 241343
+actct F 798627375 242518
+actct R 796075811 241797
+actct F 792825483 240666
+actct R 820323797 249752
+actct F 793077505 240768
+actct R 801039470 243180
+actct F 795991311 241642
+actct R 793320605 240975
+actct F 774335489 234459
+actct R 794137618 241094
+actct F 795324457 241505
+actct R 795546651 241569
+actct F 814423233 247969
+actct R 800532545 243017
+actct F 811308951 247160
+actct R 795039386 241367
+actct F 795174751 241413
+actct R 793794250 240968
+actct F 793056255 240852
+actct R 792418359 240727
+actct F 840617531 256538
+actct R 774110899 234399
+actct F 799254789 242725
+actct R 773537471 234227
+actct F 795964971 241700
+actct R 819526996 249489
+actct F 774995279 234682
+actct R 795308204 241351
+actct F 795031351 241332
+actct R 794416865 241179
+actct F 795747353 241569
+actct R 779329682 236014
+actct F 773588693 234206
+RESULT: PASS
+============================
+
+========== [PASS] ==========úESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038bedc
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0xf42c
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+============================
+CTIDH fp test: BITS=511, 16 limbs
+fp backend: RSA accelerator (mul/sq), RV32 assembly (rest)

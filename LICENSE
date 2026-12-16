@@ -1,0 +1,9 @@
+The code derived from high-ctidh (https://ctidh.isogeny.org/) is in the
+public domain; see crypto_nike/ctidh/LICENSE and crypto_nike/ctidh/AUTHORS.md.
+The files in common/ that state "Public domain" in their header
+(aes, fips202, sha2, nistrng) remain in the public domain.
+
+Everything else (the RV32 port, the assembly and its generator, the
+accelerator driver, the HAL and startup code, build files, scripts and
+tests) is dual-licensed under Apache-2.0 and under the conditions of CC0,
+as stated in crypto_nike/ctidh/LICENSE.

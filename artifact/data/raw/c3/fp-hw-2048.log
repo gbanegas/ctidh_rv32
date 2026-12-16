@@ -1,0 +1,71 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0x171c0
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+============================
+CTIDH fp test: BITS=2048, 64 limbs
+fp backend: RV32 assembly
+fp correctness (500 random + edge cases): OK
+fp_mul3    4140551 ticks / 200
+fp_sq1     4142935 ticks / 200
+fp_add3    446935 ticks / 200
+fp_sub3    338151 ticks / 200
+fp_cswap   170135 ticks / 200
+fp_inv     195478896 ticks / 4
+fp_sqrt    195329936 ticks / 4
+ct fp_mul3 zero   n=391 min 20699
+ct fp_mul3 zero   max 20700
+ct fp_mul3 zero   mean x100 2069900
+ct fp_mul3 one    n=391 min 20699
+ct fp_mul3 one    max 20699
+ct fp_mul3 one    mean x100 2069900
+ct fp_mul3 p-1    n=416 min 20699
+ct fp_mul3 p-1    max 20699
+ct fp_mul3 p-1    mean x100 2069900
+ct fp_mul3 fixed  n=390 min 20699
+ct fp_mul3 fixed  max 20699
+ct fp_mul3 fixed  mean x100 2069900
+ct fp_mul3 random n=412 min 20699
+ct fp_mul3 random max 20699
+ct fp_mul3 random mean x100 2069900
+action stack: 193136 bytes (painted 209152)
+action     9640807860 ticks
+action ops: mulsq 354354
+            sq    77275
+            addsub 517293
+ct fp_sq2 zero   n=402 min 20711
+ct fp_sq2 zero   max 20711
+ct fp_sq2 zero   mean x100 2071100
+ct fp_sq2 one    n=394 min 20710
+ct fp_sq2 one    max 20711
+ct fp_sq2 one    mean x100 2071099
+ct fp_sq2 p-1    n=418 min 20710
+ct fp_sq2 p-1    max 20711
+ct fp_sq2 p-1    mean x100 2071099
+ct fp_sq2 fixed  n=392 min 20710
+ct fp_sq2 fixed  max 20711
+ct fp_sq2 fixed  mean x100 2071099
+ct fp_sq2 random n=394 min 20710
+ct fp_sq2 random max 20711
+ct fp_sq2 random mean x100 2071099
+RESULT: PASS
+============================
+
+========== [PASS] ==========úESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40392242
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0x171c0
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+============================
+CTIDH fp test: BITS=2048, 64 limbs
+fp backend: RV32 assembly

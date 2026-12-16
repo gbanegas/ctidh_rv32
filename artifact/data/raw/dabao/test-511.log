@@ -1,0 +1,22 @@
+============================
+SCHEME:  CTIDH-511
+PK bytes:  64
+SK bytes:  74
+SS bytes:  64
+---
+iter 0: keygen OK  shared OK  match OK
+  keygen cycles: 2338955389
+  shared cycles: 2380955632
+  pk_a: f1a67d35917f4821191eefe2273a65575e93d7761e09e77b5d0b2df07f2ff2d009ae17f3b087a95744bfa18eabc0756297a1cd6189d2229fc9db7e46ca0a9005
+  ss:   51c2186dbb5f3417e462a934548da3f6022cf39a0a811905c60d62488cb4939a5473bf69e14d245dc34e7302bb80f3c9a68b26f1071f14ba5ccaa72e7cec785a
+iter 1: keygen OK  shared OK  match OK
+  keygen cycles: 2208176196
+  shared cycles: 2365829196
+VALIDATE: OK
+---
+stack_remaining: 2095872
+RESULT: PASS
+============================
+
+========== [PASS] ==========
+

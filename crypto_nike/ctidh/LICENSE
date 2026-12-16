@@ -1,0 +1,7 @@
+The code in this directory derived from high-ctidh
+(https://ctidh.isogeny.org/, authors listed in AUTHORS.md) is in the
+public domain, as is the djbsort code in int32_sort.c.
+
+The anonlib additions (the RV32 port, assembly and its generator, glue
+code and tests) are dual-licensed like the rest of anonlib, under
+Apache-2.0 and under the conditions of CC0.

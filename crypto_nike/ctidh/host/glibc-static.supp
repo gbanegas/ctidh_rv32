@@ -1,0 +1,12 @@
+# Static glibc start-up (before main, before any value is marked secret):
+# _dl_init_paths parses the library path with strsep, and the SSE4.2
+# strcspn reads past the string end, which memcheck flags on some
+# glibc/valgrind pairs (e.g. Debian trixie glibc 2.41 + valgrind 3.24).
+{
+   static-glibc-init-strcspn
+   Memcheck:Cond
+   fun:__strcspn_sse42
+   fun:strsep
+   fun:fillin_rpath*
+   fun:_dl_init_paths
+}

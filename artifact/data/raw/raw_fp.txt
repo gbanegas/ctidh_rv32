@@ -1,0 +1,1000 @@
+c 511: CTIDH fp test: BITS=511, 16 limbs
+c 511: fp backend: portable C
+c 511: fp correctness (2000 random + edge cases): OK
+c 511: fp_mul3    17740 ticks / 200
+c 511: fp_mul4    35504 ticks / 200
+c 511: fp_sq1     17756 ticks / 200
+c 511: fp_add3    2088 ticks / 200
+c 511: fp_sub3    1010 ticks / 200
+c 511: fp_cswap   406 ticks / 200
+c 511: fp_inv     214550 ticks / 4
+c 511: fp_sqrt    213861 ticks / 4
+c 511: ct fp_mul3 samples 7000 elapsed 802004
+c 511: ct fp_mul3 zero   n=999 min 88
+c 511: ct fp_mul3 zero   max 89
+c 511: ct fp_mul3 zero   mean x100 8876
+c 511: ct fp_mul3 zero   sum 88675
+c 511: ct fp_mul3 zero   sumsq 7871307
+c 511: ct fp_mul3 one    n=1026 min 88
+c 511: ct fp_mul3 one    max 89
+c 511: ct fp_mul3 one    mean x100 8876
+c 511: ct fp_mul3 one    sum 91071
+c 511: ct fp_mul3 one    sumsq 8083935
+c 511: ct fp_mul3 p-1    n=1013 min 88
+c 511: ct fp_mul3 p-1    max 89
+c 511: ct fp_mul3 p-1    mean x100 8876
+c 511: ct fp_mul3 p-1    sum 89916
+c 511: ct fp_mul3 p-1    sumsq 7981316
+c 511: ct fp_mul3 fixed  n=992 min 88
+c 511: ct fp_mul3 fixed  max 89
+c 511: ct fp_mul3 fixed  mean x100 8880
+c 511: ct fp_mul3 fixed  sum 88093
+c 511: ct fp_mul3 fixed  sumsq 7823117
+c 511: ct fp_mul3 random n=1037 min 88
+c 511: ct fp_mul3 random max 89
+c 511: ct fp_mul3 random mean x100 8876
+c 511: ct fp_mul3 random sum 92045
+c 511: ct fp_mul3 random sumsq 8170181
+c 511: ct fp_mul3 small  n=952 min 88
+c 511: ct fp_mul3 small  max 89
+c 511: ct fp_mul3 small  mean x100 8874
+c 511: ct fp_mul3 small  sum 84481
+c 511: ct fp_mul3 small  sumsq 7497073
+c 511: ct fp_mul3 low    n=981 min 88
+c 511: ct fp_mul3 low    max 89
+c 511: ct fp_mul3 low    mean x100 8873
+c 511: ct fp_mul3 low    sum 87049
+c 511: ct fp_mul3 low    sumsq 7724481
+c 511: action stack: 34944 bytes (painted 1048576)
+c 511: action     31829533 ticks
+c 511: action ops: mulsq 312110
+c 511:             sq    82562
+c 511:             addsub 348033
+c 511: ct fp_sq2 samples 7000 elapsed 802636
+c 511: ct fp_sq2 zero   n=982 min 88
+c 511: ct fp_sq2 zero   max 89
+c 511: ct fp_sq2 zero   mean x100 8881
+c 511: ct fp_sq2 zero   sum 87216
+c 511: ct fp_sq2 zero   sumsq 7746208
+c 511: ct fp_sq2 one    n=1017 min 88
+c 511: ct fp_sq2 one    max 89
+c 511: ct fp_sq2 one    mean x100 8882
+c 511: ct fp_sq2 one    sum 90339
+c 511: ct fp_sq2 one    sumsq 8024859
+c 511: ct fp_sq2 p-1    n=997 min 88
+c 511: ct fp_sq2 p-1    max 89
+c 511: ct fp_sq2 p-1    mean x100 8882
+c 511: ct fp_sq2 p-1    sum 88559
+c 511: ct fp_sq2 p-1    sumsq 7866439
+c 511: ct fp_sq2 fixed  n=992 min 88
+c 511: ct fp_sq2 fixed  max 89
+c 511: ct fp_sq2 fixed  mean x100 8882
+c 511: ct fp_sq2 fixed  sum 88119
+c 511: ct fp_sq2 fixed  sumsq 7827719
+c 511: ct fp_sq2 random n=987 min 88
+c 511: ct fp_sq2 random max 89
+c 511: ct fp_sq2 random mean x100 8882
+c 511: ct fp_sq2 random sum 87672
+c 511: ct fp_sq2 random sumsq 7787760
+c 511: ct fp_sq2 small  n=996 min 88
+c 511: ct fp_sq2 small  max 89
+c 511: ct fp_sq2 small  mean x100 8884
+c 511: ct fp_sq2 small  sum 88485
+c 511: ct fp_sq2 small  sumsq 7861173
+c 511: ct fp_sq2 low    n=1029 min 88
+c 511: ct fp_sq2 low    max 89
+c 511: ct fp_sq2 low    mean x100 8883
+c 511: ct fp_sq2 low    sum 91412
+c 511: ct fp_sq2 low    sumsq 8120796
+c 511: ct fp_mul4 samples 7000 elapsed 1424025
+c 511: ct fp_mul4 zero   n=1011 min 177
+c 511: ct fp_mul4 zero   max 178
+c 511: ct fp_mul4 zero   mean x100 17763
+c 511: ct fp_mul4 zero   sum 179593
+c 511: ct fp_mul4 zero   sumsq 31902949
+c 511: ct fp_mul4 one    n=965 min 177
+c 511: ct fp_mul4 one    max 178
+c 511: ct fp_mul4 one    mean x100 17761
+c 511: ct fp_mul4 one    sum 171394
+c 511: ct fp_mul4 one    sumsq 30441580
+c 511: ct fp_mul4 p-1    n=971 min 177
+c 511: ct fp_mul4 p-1    max 178
+c 511: ct fp_mul4 p-1    mean x100 17760
+c 511: ct fp_mul4 p-1    sum 172450
+c 511: ct fp_mul4 p-1    sumsq 30627424
+c 511: ct fp_mul4 fixed  n=972 min 177
+c 511: ct fp_mul4 fixed  max 178
+c 511: ct fp_mul4 fixed  mean x100 17759
+c 511: ct fp_mul4 fixed  sum 172623
+c 511: ct fp_mul4 fixed  sumsq 30657333
+c 511: ct fp_mul4 random n=1031 min 177
+c 511: ct fp_mul4 random max 178
+c 511: ct fp_mul4 random mean x100 17759
+c 511: ct fp_mul4 random sum 183098
+c 511: ct fp_mul4 random sumsq 32517104
+c 511: ct fp_mul4 small  n=1049 min 177
+c 511: ct fp_mul4 small  max 178
+c 511: ct fp_mul4 small  mean x100 17756
+c 511: ct fp_mul4 small  sum 186268
+c 511: ct fp_mul4 small  sumsq 33075346
+c 511: ct fp_mul4 low    n=1001 min 177
+c 511: ct fp_mul4 low    max 178
+c 511: ct fp_mul4 low    mean x100 17758
+c 511: ct fp_mul4 low    sum 177765
+c 511: ct fp_mul4 low    sumsq 31569069
+c 511: RESULT: PASS
+asm 511: CTIDH fp test: BITS=511, 16 limbs
+asm 511: fp backend: RV32 assembly
+asm 511: fp correctness (2000 random + edge cases): OK
+asm 511: fp_mul3    9660 ticks / 200
+asm 511: fp_mul4    19344 ticks / 200
+asm 511: fp_sq1     7974 ticks / 200
+asm 511: fp_add3    680 ticks / 200
+asm 511: fp_sub3    552 ticks / 200
+asm 511: fp_cswap   276 ticks / 200
+asm 511: fp_inv     99685 ticks / 4
+asm 511: fp_sqrt    99353 ticks / 4
+asm 511: ct fp_mul3 samples 7000 elapsed 519204
+asm 511: ct fp_mul3 zero   n=999 min 48
+asm 511: ct fp_mul3 zero   max 49
+asm 511: ct fp_mul3 zero   mean x100 4835
+asm 511: ct fp_mul3 zero   sum 48309
+asm 511: ct fp_mul3 zero   sumsq 2336325
+asm 511: ct fp_mul3 one    n=1026 min 48
+asm 511: ct fp_mul3 one    max 49
+asm 511: ct fp_mul3 one    mean x100 4835
+asm 511: ct fp_mul3 one    sum 49611
+asm 511: ct fp_mul3 one    sumsq 2399115
+asm 511: ct fp_mul3 p-1    n=1013 min 48
+asm 511: ct fp_mul3 p-1    max 49
+asm 511: ct fp_mul3 p-1    mean x100 4838
+asm 511: ct fp_mul3 p-1    sum 49009
+asm 511: ct fp_mul3 p-1    sumsq 2371297
+asm 511: ct fp_mul3 fixed  n=992 min 48
+asm 511: ct fp_mul3 fixed  max 49
+asm 511: ct fp_mul3 fixed  mean x100 4835
+asm 511: ct fp_mul3 fixed  sum 47967
+asm 511: ct fp_mul3 fixed  sumsq 2319615
+asm 511: ct fp_mul3 random n=1037 min 48
+asm 511: ct fp_mul3 random max 49
+asm 511: ct fp_mul3 random mean x100 4837
+asm 511: ct fp_mul3 random sum 50169
+asm 511: ct fp_mul3 random sumsq 2427369
+asm 511: ct fp_mul3 small  n=952 min 48
+asm 511: ct fp_mul3 small  max 49
+asm 511: ct fp_mul3 small  mean x100 4835
+asm 511: ct fp_mul3 small  sum 46036
+asm 511: ct fp_mul3 small  sumsq 2226388
+asm 511: ct fp_mul3 low    n=981 min 48
+asm 511: ct fp_mul3 low    max 49
+asm 511: ct fp_mul3 low    mean x100 4834
+asm 511: ct fp_mul3 low    sum 47424
+asm 511: ct fp_mul3 low    sumsq 2292816
+asm 511: action stack: 34832 bytes (painted 1048576)
+asm 511: action     16729452 ticks
+asm 511: action ops: mulsq 312110
+asm 511:             sq    82562
+asm 511:             addsub 348033
+asm 511: ct fp_sq2 samples 7000 elapsed 460266
+asm 511: ct fp_sq2 zero   n=982 min 39
+asm 511: ct fp_sq2 zero   max 40
+asm 511: ct fp_sq2 zero   mean x100 3993
+asm 511: ct fp_sq2 zero   sum 39215
+asm 511: ct fp_sq2 zero   sumsq 1566065
+asm 511: ct fp_sq2 one    n=1017 min 39
+asm 511: ct fp_sq2 one    max 40
+asm 511: ct fp_sq2 one    mean x100 3995
+asm 511: ct fp_sq2 one    sum 40632
+asm 511: ct fp_sq2 one    sumsq 1623408
+asm 511: ct fp_sq2 p-1    n=997 min 39
+asm 511: ct fp_sq2 p-1    max 40
+asm 511: ct fp_sq2 p-1    mean x100 3993
+asm 511: ct fp_sq2 p-1    sum 39812
+asm 511: ct fp_sq2 p-1    sumsq 1589828
+asm 511: ct fp_sq2 fixed  n=992 min 39
+asm 511: ct fp_sq2 fixed  max 40
+asm 511: ct fp_sq2 fixed  mean x100 3993
+asm 511: ct fp_sq2 fixed  sum 39612
+asm 511: ct fp_sq2 fixed  sumsq 1581828
+asm 511: ct fp_sq2 random n=987 min 39
+asm 511: ct fp_sq2 random max 40
+asm 511: ct fp_sq2 random mean x100 3993
+asm 511: ct fp_sq2 random sum 39417
+asm 511: ct fp_sq2 random sumsq 1574223
+asm 511: ct fp_sq2 small  n=996 min 39
+asm 511: ct fp_sq2 small  max 40
+asm 511: ct fp_sq2 small  mean x100 3993
+asm 511: ct fp_sq2 small  sum 39777
+asm 511: ct fp_sq2 small  sumsq 1588623
+asm 511: ct fp_sq2 low    n=1029 min 39
+asm 511: ct fp_sq2 low    max 40
+asm 511: ct fp_sq2 low    mean x100 3993
+asm 511: ct fp_sq2 low    sum 41094
+asm 511: ct fp_sq2 low    sumsq 1641186
+asm 511: ct fp_mul4 samples 7000 elapsed 858425
+asm 511: ct fp_mul4 zero   n=1011 min 96
+asm 511: ct fp_mul4 zero   max 97
+asm 511: ct fp_mul4 zero   mean x100 9680
+asm 511: ct fp_mul4 zero   sum 97868
+asm 511: ct fp_mul4 zero   sumsq 9474092
+asm 511: ct fp_mul4 one    n=965 min 96
+asm 511: ct fp_mul4 one    max 97
+asm 511: ct fp_mul4 one    mean x100 9679
+asm 511: ct fp_mul4 one    sum 93404
+asm 511: ct fp_mul4 one    sumsq 9040892
+asm 511: ct fp_mul4 p-1    n=971 min 96
+asm 511: ct fp_mul4 p-1    max 97
+asm 511: ct fp_mul4 p-1    mean x100 9680
+asm 511: ct fp_mul4 p-1    sum 93996
+asm 511: ct fp_mul4 p-1    sumsq 9099276
+asm 511: ct fp_mul4 fixed  n=972 min 96
+asm 511: ct fp_mul4 fixed  max 97
+asm 511: ct fp_mul4 fixed  mean x100 9680
+asm 511: ct fp_mul4 fixed  sum 94095
+asm 511: ct fp_mul4 fixed  sumsq 9109071
+asm 511: ct fp_mul4 random n=1031 min 96
+asm 511: ct fp_mul4 random max 97
+asm 511: ct fp_mul4 random mean x100 9679
+asm 511: ct fp_mul4 random sum 99794
+asm 511: ct fp_mul4 random sumsq 9659570
+asm 511: ct fp_mul4 small  n=1049 min 96
+asm 511: ct fp_mul4 small  max 97
+asm 511: ct fp_mul4 small  mean x100 9680
+asm 511: ct fp_mul4 small  sum 101549
+asm 511: ct fp_mul4 small  sumsq 9830669
+asm 511: ct fp_mul4 low    n=1001 min 96
+asm 511: ct fp_mul4 low    max 97
+asm 511: ct fp_mul4 low    mean x100 9681
+asm 511: ct fp_mul4 low    sum 96910
+asm 511: ct fp_mul4 low    sumsq 9382318
+asm 511: RESULT: PASS
+c 512: CTIDH fp test: BITS=512, 16 limbs
+c 512: fp backend: portable C
+c 512: fp correctness (2000 random + edge cases): OK
+c 512: fp_mul3    17740 ticks / 200
+c 512: fp_mul4    35504 ticks / 200
+c 512: fp_sq1     17756 ticks / 200
+c 512: fp_add3    2088 ticks / 200
+c 512: fp_sub3    1010 ticks / 200
+c 512: fp_cswap   406 ticks / 200
+c 512: fp_inv     214550 ticks / 4
+c 512: fp_sqrt    213860 ticks / 4
+c 512: ct fp_mul3 samples 7000 elapsed 802004
+c 512: ct fp_mul3 zero   n=999 min 88
+c 512: ct fp_mul3 zero   max 89
+c 512: ct fp_mul3 zero   mean x100 8874
+c 512: ct fp_mul3 zero   sum 88658
+c 512: ct fp_mul3 zero   sumsq 7868298
+c 512: ct fp_mul3 one    n=1026 min 88
+c 512: ct fp_mul3 one    max 89
+c 512: ct fp_mul3 one    mean x100 8874
+c 512: ct fp_mul3 one    sum 91056
+c 512: ct fp_mul3 one    sumsq 8081280
+c 512: ct fp_mul3 p-1    n=1013 min 88
+c 512: ct fp_mul3 p-1    max 89
+c 512: ct fp_mul3 p-1    mean x100 8874
+c 512: ct fp_mul3 p-1    sum 89901
+c 512: ct fp_mul3 p-1    sumsq 7978661
+c 512: ct fp_mul3 fixed  n=992 min 88
+c 512: ct fp_mul3 fixed  max 89
+c 512: ct fp_mul3 fixed  mean x100 8877
+c 512: ct fp_mul3 fixed  sum 88060
+c 512: ct fp_mul3 fixed  sumsq 7817276
+c 512: ct fp_mul3 random n=1037 min 88
+c 512: ct fp_mul3 random max 89
+c 512: ct fp_mul3 random mean x100 8876
+c 512: ct fp_mul3 random sum 92052
+c 512: ct fp_mul3 random sumsq 8171420
+c 512: ct fp_mul3 small  n=952 min 88
+c 512: ct fp_mul3 small  max 89
+c 512: ct fp_mul3 small  mean x100 8877
+c 512: ct fp_mul3 small  sum 84514
+c 512: ct fp_mul3 small  sumsq 7502914
+c 512: ct fp_mul3 low    n=981 min 88
+c 512: ct fp_mul3 low    max 89
+c 512: ct fp_mul3 low    mean x100 8876
+c 512: ct fp_mul3 low    sum 87077
+c 512: ct fp_mul3 low    sumsq 7729437
+c 512: action stack: 34848 bytes (painted 1048576)
+c 512: action     44818975 ticks
+c 512: action ops: mulsq 439983
+c 512:             sq    117238
+c 512:             addsub 484588
+c 512: ct fp_sq2 samples 7000 elapsed 802634
+c 512: ct fp_sq2 zero   n=982 min 88
+c 512: ct fp_sq2 zero   max 89
+c 512: ct fp_sq2 zero   mean x100 8883
+c 512: ct fp_sq2 zero   sum 87236
+c 512: ct fp_sq2 zero   sumsq 7749748
+c 512: ct fp_sq2 one    n=1006 min 88
+c 512: ct fp_sq2 one    max 89
+c 512: ct fp_sq2 one    mean x100 8881
+c 512: ct fp_sq2 one    sum 89352
+c 512: ct fp_sq2 one    sumsq 7936312
+c 512: ct fp_sq2 p-1    n=999 min 88
+c 512: ct fp_sq2 p-1    max 89
+c 512: ct fp_sq2 p-1    mean x100 8882
+c 512: ct fp_sq2 p-1    sum 88735
+c 512: ct fp_sq2 p-1    sumsq 7881927
+c 512: ct fp_sq2 fixed  n=1035 min 88
+c 512: ct fp_sq2 fixed  max 89
+c 512: ct fp_sq2 fixed  mean x100 8882
+c 512: ct fp_sq2 fixed  sum 91939
+c 512: ct fp_sq2 fixed  sumsq 8167083
+c 512: ct fp_sq2 random n=979 min 88
+c 512: ct fp_sq2 random max 89
+c 512: ct fp_sq2 random mean x100 8883
+c 512: ct fp_sq2 random sum 86972
+c 512: ct fp_sq2 random sumsq 7726516
+c 512: ct fp_sq2 small  n=1013 min 88
+c 512: ct fp_sq2 small  max 89
+c 512: ct fp_sq2 small  mean x100 8882
+c 512: ct fp_sq2 small  sum 89980
+c 512: ct fp_sq2 small  sumsq 7992644
+c 512: ct fp_sq2 low    n=986 min 88
+c 512: ct fp_sq2 low    max 89
+c 512: ct fp_sq2 low    mean x100 8883
+c 512: ct fp_sq2 low    sum 87594
+c 512: ct fp_sq2 low    sumsq 7781786
+c 512: ct fp_mul4 samples 7000 elapsed 1424026
+c 512: ct fp_mul4 zero   n=962 min 177
+c 512: ct fp_mul4 zero   max 178
+c 512: ct fp_mul4 zero   mean x100 17760
+c 512: ct fp_mul4 zero   sum 170855
+c 512: ct fp_mul4 zero   sumsq 30344753
+c 512: ct fp_mul4 one    n=1061 min 177
+c 512: ct fp_mul4 one    max 178
+c 512: ct fp_mul4 one    mean x100 17760
+c 512: ct fp_mul4 one    sum 188434
+c 512: ct fp_mul4 one    sumsq 33466204
+c 512: ct fp_mul4 p-1    n=1010 min 177
+c 512: ct fp_mul4 p-1    max 178
+c 512: ct fp_mul4 p-1    mean x100 17756
+c 512: ct fp_mul4 p-1    sum 179344
+c 512: ct fp_mul4 p-1    sumsq 31846060
+c 512: ct fp_mul4 fixed  n=1014 min 177
+c 512: ct fp_mul4 fixed  max 178
+c 512: ct fp_mul4 fixed  mean x100 17760
+c 512: ct fp_mul4 fixed  sum 180087
+c 512: ct fp_mul4 fixed  sumsq 31983801
+c 512: ct fp_mul4 random n=997 min 177
+c 512: ct fp_mul4 random max 178
+c 512: ct fp_mul4 random mean x100 17756
+c 512: ct fp_mul4 random sum 177036
+c 512: ct fp_mul4 random sumsq 31436298
+c 512: ct fp_mul4 small  n=945 min 177
+c 512: ct fp_mul4 small  max 178
+c 512: ct fp_mul4 small  mean x100 17762
+c 512: ct fp_mul4 small  sum 167856
+c 512: ct fp_mul4 small  sumsq 29815710
+c 512: ct fp_mul4 low    n=1011 min 177
+c 512: ct fp_mul4 low    max 178
+c 512: ct fp_mul4 low    mean x100 17762
+c 512: ct fp_mul4 low    sum 179583
+c 512: ct fp_mul4 low    sumsq 31899399
+c 512: RESULT: PASS
+asm 512: CTIDH fp test: BITS=512, 16 limbs
+asm 512: fp backend: RV32 assembly
+asm 512: fp correctness (2000 random + edge cases): OK
+asm 512: fp_mul3    9660 ticks / 200
+asm 512: fp_mul4    19344 ticks / 200
+asm 512: fp_sq1     7974 ticks / 200
+asm 512: fp_add3    680 ticks / 200
+asm 512: fp_sub3    552 ticks / 200
+asm 512: fp_cswap   276 ticks / 200
+asm 512: fp_inv     99685 ticks / 4
+asm 512: fp_sqrt    99353 ticks / 4
+asm 512: ct fp_mul3 samples 7000 elapsed 519204
+asm 512: ct fp_mul3 zero   n=999 min 48
+asm 512: ct fp_mul3 zero   max 49
+asm 512: ct fp_mul3 zero   mean x100 4835
+asm 512: ct fp_mul3 zero   sum 48308
+asm 512: ct fp_mul3 zero   sumsq 2336228
+asm 512: ct fp_mul3 one    n=1026 min 48
+asm 512: ct fp_mul3 one    max 49
+asm 512: ct fp_mul3 one    mean x100 4835
+asm 512: ct fp_mul3 one    sum 49615
+asm 512: ct fp_mul3 one    sumsq 2399503
+asm 512: ct fp_mul3 p-1    n=1013 min 48
+asm 512: ct fp_mul3 p-1    max 49
+asm 512: ct fp_mul3 p-1    mean x100 4837
+asm 512: ct fp_mul3 p-1    sum 49005
+asm 512: ct fp_mul3 p-1    sumsq 2370909
+asm 512: ct fp_mul3 fixed  n=992 min 48
+asm 512: ct fp_mul3 fixed  max 49
+asm 512: ct fp_mul3 fixed  mean x100 4835
+asm 512: ct fp_mul3 fixed  sum 47967
+asm 512: ct fp_mul3 fixed  sumsq 2319615
+asm 512: ct fp_mul3 random n=1037 min 48
+asm 512: ct fp_mul3 random max 49
+asm 512: ct fp_mul3 random mean x100 4837
+asm 512: ct fp_mul3 random sum 50170
+asm 512: ct fp_mul3 random sumsq 2427466
+asm 512: ct fp_mul3 small  n=952 min 48
+asm 512: ct fp_mul3 small  max 49
+asm 512: ct fp_mul3 small  mean x100 4834
+asm 512: ct fp_mul3 small  sum 46029
+asm 512: ct fp_mul3 small  sumsq 2225709
+asm 512: ct fp_mul3 low    n=981 min 48
+asm 512: ct fp_mul3 low    max 49
+asm 512: ct fp_mul3 low    mean x100 4834
+asm 512: ct fp_mul3 low    sum 47424
+asm 512: ct fp_mul3 low    sumsq 2292816
+asm 512: action stack: 34736 bytes (painted 1048576)
+asm 512: action     23552935 ticks
+asm 512: action ops: mulsq 439983
+asm 512:             sq    117238
+asm 512:             addsub 484588
+asm 512: ct fp_sq2 samples 7000 elapsed 460264
+asm 512: ct fp_sq2 zero   n=982 min 39
+asm 512: ct fp_sq2 zero   max 40
+asm 512: ct fp_sq2 zero   mean x100 3993
+asm 512: ct fp_sq2 zero   sum 39217
+asm 512: ct fp_sq2 zero   sumsq 1566223
+asm 512: ct fp_sq2 one    n=1006 min 39
+asm 512: ct fp_sq2 one    max 40
+asm 512: ct fp_sq2 one    mean x100 3994
+asm 512: ct fp_sq2 one    sum 40189
+asm 512: ct fp_sq2 one    sumsq 1605571
+asm 512: ct fp_sq2 p-1    n=999 min 39
+asm 512: ct fp_sq2 p-1    max 40
+asm 512: ct fp_sq2 p-1    mean x100 3993
+asm 512: ct fp_sq2 p-1    sum 39894
+asm 512: ct fp_sq2 p-1    sumsq 1593186
+asm 512: ct fp_sq2 fixed  n=1035 min 39
+asm 512: ct fp_sq2 fixed  max 40
+asm 512: ct fp_sq2 fixed  mean x100 3992
+asm 512: ct fp_sq2 fixed  sum 41319
+asm 512: ct fp_sq2 fixed  sumsq 1649601
+asm 512: ct fp_sq2 random n=979 min 39
+asm 512: ct fp_sq2 random max 40
+asm 512: ct fp_sq2 random mean x100 3993
+asm 512: ct fp_sq2 random sum 39094
+asm 512: ct fp_sq2 random sumsq 1561186
+asm 512: ct fp_sq2 small  n=1013 min 39
+asm 512: ct fp_sq2 small  max 40
+asm 512: ct fp_sq2 small  mean x100 3993
+asm 512: ct fp_sq2 small  sum 40459
+asm 512: ct fp_sq2 small  sumsq 1615981
+asm 512: ct fp_sq2 low    n=986 min 39
+asm 512: ct fp_sq2 low    max 40
+asm 512: ct fp_sq2 low    mean x100 3994
+asm 512: ct fp_sq2 low    sum 39381
+asm 512: ct fp_sq2 low    sumsq 1572939
+asm 512: ct fp_mul4 samples 7000 elapsed 858426
+asm 512: ct fp_mul4 zero   n=962 min 96
+asm 512: ct fp_mul4 zero   max 97
+asm 512: ct fp_mul4 zero   mean x100 9678
+asm 512: ct fp_mul4 zero   sum 93107
+asm 512: ct fp_mul4 zero   sumsq 9011507
+asm 512: ct fp_mul4 one    n=1061 min 96
+asm 512: ct fp_mul4 one    max 97
+asm 512: ct fp_mul4 one    mean x100 9679
+asm 512: ct fp_mul4 one    sum 102701
+asm 512: ct fp_mul4 one    sumsq 9941261
+asm 512: ct fp_mul4 p-1    n=1010 min 96
+asm 512: ct fp_mul4 p-1    max 97
+asm 512: ct fp_mul4 p-1    mean x100 9680
+asm 512: ct fp_mul4 p-1    sum 97771
+asm 512: ct fp_mul4 p-1    sumsq 9464683
+asm 512: ct fp_mul4 fixed  n=1014 min 96
+asm 512: ct fp_mul4 fixed  max 97
+asm 512: ct fp_mul4 fixed  mean x100 9681
+asm 512: ct fp_mul4 fixed  sum 98169
+asm 512: ct fp_mul4 fixed  sumsq 9504249
+asm 512: ct fp_mul4 random n=997 min 96
+asm 512: ct fp_mul4 random max 97
+asm 512: ct fp_mul4 random mean x100 9680
+asm 512: ct fp_mul4 random sum 96514
+asm 512: ct fp_mul4 random sumsq 9343138
+asm 512: ct fp_mul4 small  n=945 min 96
+asm 512: ct fp_mul4 small  max 97
+asm 512: ct fp_mul4 small  mean x100 9679
+asm 512: ct fp_mul4 small  sum 91469
+asm 512: ct fp_mul4 small  sumsq 8853677
+asm 512: ct fp_mul4 low    n=1011 min 96
+asm 512: ct fp_mul4 low    max 97
+asm 512: ct fp_mul4 low    mean x100 9680
+asm 512: ct fp_mul4 low    sum 97870
+asm 512: ct fp_mul4 low    sumsq 9474478
+asm 512: RESULT: PASS
+c 1024: CTIDH fp test: BITS=1024, 32 limbs
+c 1024: fp backend: portable C
+c 1024: fp correctness (1000 random + edge cases): OK
+c 1024: fp_mul3    65996 ticks / 200
+c 1024: fp_mul4    132016 ticks / 200
+c 1024: fp_sq1     66012 ticks / 200
+c 1024: fp_add3    4072 ticks / 200
+c 1024: fp_sub3    1970 ticks / 200
+c 1024: fp_cswap   790 ticks / 200
+c 1024: fp_inv     1568565 ticks / 4
+c 1024: fp_sqrt    1567292 ticks / 4
+c 1024: ct fp_mul3 samples 7000 elapsed 2573285
+c 1024: ct fp_mul3 zero   n=976 min 330
+c 1024: ct fp_mul3 zero   max 331
+c 1024: ct fp_mul3 zero   mean x100 33004
+c 1024: ct fp_mul3 zero   sum 322121
+c 1024: ct fp_mul3 zero   sumsq 106313501
+c 1024: ct fp_mul3 one    n=1065 min 330
+c 1024: ct fp_mul3 one    max 331
+c 1024: ct fp_mul3 one    mean x100 33004
+c 1024: ct fp_mul3 one    sum 351496
+c 1024: ct fp_mul3 one    sumsq 116008906
+c 1024: ct fp_mul3 p-1    n=965 min 330
+c 1024: ct fp_mul3 p-1    max 331
+c 1024: ct fp_mul3 p-1    mean x100 33003
+c 1024: ct fp_mul3 p-1    sum 318485
+c 1024: ct fp_mul3 p-1    sumsq 105111635
+c 1024: ct fp_mul3 fixed  n=992 min 330
+c 1024: ct fp_mul3 fixed  max 331
+c 1024: ct fp_mul3 fixed  mean x100 33004
+c 1024: ct fp_mul3 fixed  sum 327404
+c 1024: ct fp_mul3 fixed  sumsq 108057884
+c 1024: ct fp_mul3 random n=960 min 330
+c 1024: ct fp_mul3 random max 331
+c 1024: ct fp_mul3 random mean x100 33003
+c 1024: ct fp_mul3 random sum 316837
+c 1024: ct fp_mul3 random sumsq 104568457
+c 1024: ct fp_mul3 small  n=1038 min 330
+c 1024: ct fp_mul3 small  max 331
+c 1024: ct fp_mul3 small  mean x100 33004
+c 1024: ct fp_mul3 small  sum 342588
+c 1024: ct fp_mul3 small  sumsq 113069928
+c 1024: ct fp_mul3 low    n=1004 min 330
+c 1024: ct fp_mul3 low    max 331
+c 1024: ct fp_mul3 low    mean x100 33004
+c 1024: ct fp_mul3 low    sum 331362
+c 1024: ct fp_mul3 low    sumsq 109363362
+c 1024: action stack: 77200 bytes (painted 1048576)
+c 1024: action     131911258 ticks
+c 1024: action ops: mulsq 366747
+c 1024:             sq    84270
+c 1024:             addsub 479284
+c 1024: ct fp_sq2 samples 7000 elapsed 2573916
+c 1024: ct fp_sq2 zero   n=990 min 330
+c 1024: ct fp_sq2 zero   max 331
+c 1024: ct fp_sq2 zero   mean x100 33012
+c 1024: ct fp_sq2 zero   sum 326825
+c 1024: ct fp_sq2 zero   sumsq 107893625
+c 1024: ct fp_sq2 one    n=1033 min 330
+c 1024: ct fp_sq2 one    max 331
+c 1024: ct fp_sq2 one    mean x100 33010
+c 1024: ct fp_sq2 one    sum 341001
+c 1024: ct fp_sq2 one    sumsq 112567071
+c 1024: ct fp_sq2 p-1    n=1008 min 330
+c 1024: ct fp_sq2 p-1    max 331
+c 1024: ct fp_sq2 p-1    mean x100 33010
+c 1024: ct fp_sq2 p-1    sum 332741
+c 1024: ct fp_sq2 p-1    sumsq 109837961
+c 1024: ct fp_sq2 fixed  n=970 min 330
+c 1024: ct fp_sq2 fixed  max 331
+c 1024: ct fp_sq2 fixed  mean x100 33010
+c 1024: ct fp_sq2 fixed  sum 320200
+c 1024: ct fp_sq2 fixed  sumsq 105699100
+c 1024: ct fp_sq2 random n=954 min 330
+c 1024: ct fp_sq2 random max 331
+c 1024: ct fp_sq2 random mean x100 33011
+c 1024: ct fp_sq2 random sum 314925
+c 1024: ct fp_sq2 random sumsq 103960005
+c 1024: ct fp_sq2 small  n=1071 min 330
+c 1024: ct fp_sq2 small  max 331
+c 1024: ct fp_sq2 small  mean x100 33011
+c 1024: ct fp_sq2 small  sum 353557
+c 1024: ct fp_sq2 small  sumsq 116715847
+c 1024: ct fp_sq2 low    n=974 min 330
+c 1024: ct fp_sq2 low    max 331
+c 1024: ct fp_sq2 low    mean x100 33010
+c 1024: ct fp_sq2 low    sum 321526
+c 1024: ct fp_sq2 low    sumsq 106138666
+c 1024: ct fp_mul4 samples 7000 elapsed 4884265
+c 1024: ct fp_mul4 zero   n=996 min 660
+c 1024: ct fp_mul4 zero   max 661
+c 1024: ct fp_mul4 zero   mean x100 66014
+c 1024: ct fp_mul4 zero   sum 657507
+c 1024: ct fp_mul4 zero   sumsq 434051787
+c 1024: ct fp_mul4 one    n=1015 min 660
+c 1024: ct fp_mul4 one    max 661
+c 1024: ct fp_mul4 one    mean x100 66014
+c 1024: ct fp_mul4 one    sum 670046
+c 1024: ct fp_mul4 one    sumsq 442326866
+c 1024: ct fp_mul4 p-1    n=1007 min 660
+c 1024: ct fp_mul4 p-1    max 661
+c 1024: ct fp_mul4 p-1    mean x100 66015
+c 1024: ct fp_mul4 p-1    sum 664773
+c 1024: ct fp_mul4 p-1    sumsq 438851313
+c 1024: ct fp_mul4 fixed  n=996 min 660
+c 1024: ct fp_mul4 fixed  max 661
+c 1024: ct fp_mul4 fixed  mean x100 66014
+c 1024: ct fp_mul4 fixed  sum 657501
+c 1024: ct fp_mul4 fixed  sumsq 434043861
+c 1024: ct fp_mul4 random n=1042 min 660
+c 1024: ct fp_mul4 random max 661
+c 1024: ct fp_mul4 random mean x100 66016
+c 1024: ct fp_mul4 random sum 687892
+c 1024: ct fp_mul4 random sumsq 454122412
+c 1024: ct fp_mul4 small  n=962 min 660
+c 1024: ct fp_mul4 small  max 661
+c 1024: ct fp_mul4 small  mean x100 66015
+c 1024: ct fp_mul4 small  sum 635065
+c 1024: ct fp_mul4 small  sumsq 419238745
+c 1024: ct fp_mul4 low    n=982 min 660
+c 1024: ct fp_mul4 low    max 661
+c 1024: ct fp_mul4 low    mean x100 66015
+c 1024: ct fp_mul4 low    sum 648274
+c 1024: ct fp_mul4 low    sumsq 427962634
+c 1024: RESULT: PASS
+asm 1024: CTIDH fp test: BITS=1024, 32 limbs
+asm 1024: fp backend: RV32 assembly
+asm 1024: fp correctness (1000 random + edge cases): OK
+asm 1024: fp_mul3    36504 ticks / 200
+asm 1024: fp_mul4    73032 ticks / 200
+asm 1024: fp_sq1     30010 ticks / 200
+asm 1024: fp_add3    1431 ticks / 200
+asm 1024: fp_sub3    1106 ticks / 200
+asm 1024: fp_cswap   532 ticks / 200
+asm 1024: fp_inv     735812 ticks / 4
+asm 1024: fp_sqrt    735259 ticks / 4
+asm 1024: ct fp_mul3 samples 7000 elapsed 1541065
+asm 1024: ct fp_mul3 zero   n=976 min 182
+asm 1024: ct fp_mul3 zero   max 183
+asm 1024: ct fp_mul3 zero   mean x100 18257
+asm 1024: ct fp_mul3 zero   sum 178194
+asm 1024: ct fp_mul3 zero   sumsq 32534154
+asm 1024: ct fp_mul3 one    n=1065 min 182
+asm 1024: ct fp_mul3 one    max 183
+asm 1024: ct fp_mul3 one    mean x100 18257
+asm 1024: ct fp_mul3 one    sum 194447
+asm 1024: ct fp_mul3 one    sumsq 35502265
+asm 1024: ct fp_mul3 p-1    n=965 min 182
+asm 1024: ct fp_mul3 p-1    max 183
+asm 1024: ct fp_mul3 p-1    mean x100 18257
+asm 1024: ct fp_mul3 p-1    sum 176184
+asm 1024: ct fp_mul3 p-1    sumsq 32166870
+asm 1024: ct fp_mul3 fixed  n=992 min 182
+asm 1024: ct fp_mul3 fixed  max 183
+asm 1024: ct fp_mul3 fixed  mean x100 18260
+asm 1024: ct fp_mul3 fixed  sum 181144
+asm 1024: ct fp_mul3 fixed  sumsq 33078008
+asm 1024: ct fp_mul3 random n=960 min 182
+asm 1024: ct fp_mul3 random max 183
+asm 1024: ct fp_mul3 random mean x100 18259
+asm 1024: ct fp_mul3 random sum 175289
+asm 1024: ct fp_mul3 random sumsq 32006725
+asm 1024: ct fp_mul3 small  n=1038 min 182
+asm 1024: ct fp_mul3 small  max 183
+asm 1024: ct fp_mul3 small  mean x100 18256
+asm 1024: ct fp_mul3 small  sum 189505
+asm 1024: ct fp_mul3 small  sumsq 34597697
+asm 1024: ct fp_mul3 low    n=1004 min 182
+asm 1024: ct fp_mul3 low    max 183
+asm 1024: ct fp_mul3 low    mean x100 18259
+asm 1024: ct fp_mul3 low    sum 183325
+asm 1024: ct fp_mul3 low    sumsq 33474401
+asm 1024: action stack: 77088 bytes (painted 1048576)
+asm 1024: action     70433908 ticks
+asm 1024: action ops: mulsq 366747
+asm 1024:             sq    84270
+asm 1024:             addsub 479284
+asm 1024: ct fp_sq2 samples 7000 elapsed 1313846
+asm 1024: ct fp_sq2 zero   n=990 min 150
+asm 1024: ct fp_sq2 zero   max 151
+asm 1024: ct fp_sq2 zero   mean x100 15009
+asm 1024: ct fp_sq2 zero   sum 148596
+asm 1024: ct fp_sq2 zero   sumsq 22303896
+asm 1024: ct fp_sq2 one    n=1033 min 150
+asm 1024: ct fp_sq2 one    max 151
+asm 1024: ct fp_sq2 one    mean x100 15009
+asm 1024: ct fp_sq2 one    sum 155046
+asm 1024: ct fp_sq2 one    sumsq 23271396
+asm 1024: ct fp_sq2 p-1    n=1008 min 150
+asm 1024: ct fp_sq2 p-1    max 151
+asm 1024: ct fp_sq2 p-1    mean x100 15010
+asm 1024: ct fp_sq2 p-1    sum 151303
+asm 1024: ct fp_sq2 p-1    sumsq 22711003
+asm 1024: ct fp_sq2 fixed  n=970 min 150
+asm 1024: ct fp_sq2 fixed  max 151
+asm 1024: ct fp_sq2 fixed  mean x100 15010
+asm 1024: ct fp_sq2 fixed  sum 145604
+asm 1024: ct fp_sq2 fixed  sumsq 21856304
+asm 1024: ct fp_sq2 random n=954 min 150
+asm 1024: ct fp_sq2 random max 151
+asm 1024: ct fp_sq2 random mean x100 15009
+asm 1024: ct fp_sq2 random sum 143186
+asm 1024: ct fp_sq2 random sumsq 21490886
+asm 1024: ct fp_sq2 small  n=1071 min 150
+asm 1024: ct fp_sq2 small  max 151
+asm 1024: ct fp_sq2 small  mean x100 15011
+asm 1024: ct fp_sq2 small  sum 160769
+asm 1024: ct fp_sq2 small  sumsq 24133319
+asm 1024: ct fp_sq2 low    n=974 min 150
+asm 1024: ct fp_sq2 low    max 151
+asm 1024: ct fp_sq2 low    mean x100 15009
+asm 1024: ct fp_sq2 low    sum 146193
+asm 1024: ct fp_sq2 low    sumsq 21942993
+asm 1024: ct fp_mul4 samples 7000 elapsed 2819824
+asm 1024: ct fp_mul4 zero   n=996 min 365
+asm 1024: ct fp_mul4 zero   max 366
+asm 1024: ct fp_mul4 zero   mean x100 36521
+asm 1024: ct fp_mul4 zero   sum 363754
+asm 1024: ct fp_mul4 zero   sumsq 132848534
+asm 1024: ct fp_mul4 one    n=1015 min 365
+asm 1024: ct fp_mul4 one    max 366
+asm 1024: ct fp_mul4 one    mean x100 36523
+asm 1024: ct fp_mul4 one    sum 370712
+asm 1024: ct fp_mul4 one    sumsq 135396622
+asm 1024: ct fp_mul4 p-1    n=1007 min 365
+asm 1024: ct fp_mul4 p-1    max 366
+asm 1024: ct fp_mul4 p-1    mean x100 36524
+asm 1024: ct fp_mul4 p-1    sum 367797
+asm 1024: ct fp_mul4 p-1    sumsq 134334477
+asm 1024: ct fp_mul4 fixed  n=996 min 365
+asm 1024: ct fp_mul4 fixed  max 366
+asm 1024: ct fp_mul4 fixed  mean x100 36524
+asm 1024: ct fp_mul4 fixed  sum 363783
+asm 1024: ct fp_mul4 fixed  sumsq 132869733
+asm 1024: ct fp_mul4 random n=1042 min 365
+asm 1024: ct fp_mul4 random max 366
+asm 1024: ct fp_mul4 random mean x100 36526
+asm 1024: ct fp_mul4 random sum 380601
+asm 1024: ct fp_mul4 random sumsq 139018551
+asm 1024: ct fp_mul4 small  n=962 min 365
+asm 1024: ct fp_mul4 small  max 366
+asm 1024: ct fp_mul4 small  mean x100 36523
+asm 1024: ct fp_mul4 small  sum 351354
+asm 1024: ct fp_mul4 small  sumsq 128326194
+asm 1024: ct fp_mul4 low    n=982 min 365
+asm 1024: ct fp_mul4 low    max 366
+asm 1024: ct fp_mul4 low    mean x100 36523
+asm 1024: ct fp_mul4 low    sum 358662
+asm 1024: ct fp_mul4 low    sumsq 130996542
+asm 1024: RESULT: PASS
+c 2048: CTIDH fp test: BITS=2048, 64 limbs
+c 2048: fp backend: portable C
+c 2048: fp correctness (500 random + edge cases): OK
+c 2048: fp_mul3    254668 ticks / 200
+c 2048: fp_mul4    509360 ticks / 200
+c 2048: fp_sq1     254684 ticks / 200
+c 2048: fp_add3    8042 ticks / 200
+c 2048: fp_sub3    3892 ticks / 200
+c 2048: fp_cswap   1558 ticks / 200
+c 2048: fp_inv     12011125 ticks / 4
+c 2048: fp_sqrt    12001027 ticks / 4
+c 2048: ct fp_mul3 samples 7000 elapsed 9384075
+c 2048: ct fp_mul3 zero   n=991 min 1273
+c 2048: ct fp_mul3 zero   max 1274
+c 2048: ct fp_mul3 zero   mean x100 127338
+c 2048: ct fp_mul3 zero   sum 1261924
+c 2048: ct fp_mul3 zero   sumsq 1606914646
+c 2048: ct fp_mul3 one    n=980 min 1273
+c 2048: ct fp_mul3 one    max 1274
+c 2048: ct fp_mul3 one    mean x100 127339
+c 2048: ct fp_mul3 one    sum 1247929
+c 2048: ct fp_mul3 one    sumsq 1589109203
+c 2048: ct fp_mul3 p-1    n=1060 min 1273
+c 2048: ct fp_mul3 p-1    max 1274
+c 2048: ct fp_mul3 p-1    mean x100 127339
+c 2048: ct fp_mul3 p-1    sum 1349794
+c 2048: ct fp_mul3 p-1    sumsq 1718815198
+c 2048: ct fp_mul3 fixed  n=1007 min 1273
+c 2048: ct fp_mul3 fixed  max 1274
+c 2048: ct fp_mul3 fixed  mean x100 127341
+c 2048: ct fp_mul3 fixed  sum 1282324
+c 2048: ct fp_mul3 fixed  sumsq 1632924614
+c 2048: ct fp_mul3 random n=982 min 1273
+c 2048: ct fp_mul3 random max 1274
+c 2048: ct fp_mul3 random mean x100 127341
+c 2048: ct fp_mul3 random sum 1250490
+c 2048: ct fp_mul3 random sumsq 1592388466
+c 2048: ct fp_mul3 small  n=1001 min 1273
+c 2048: ct fp_mul3 small  max 1274
+c 2048: ct fp_mul3 small  mean x100 127341
+c 2048: ct fp_mul3 small  sum 1274684
+c 2048: ct fp_mul3 small  sumsq 1623196346
+c 2048: ct fp_mul3 low    n=979 min 1273
+c 2048: ct fp_mul3 low    max 1274
+c 2048: ct fp_mul3 low    mean x100 127340
+c 2048: ct fp_mul3 low    sum 1246661
+c 2048: ct fp_mul3 low    sumsq 1587501409
+c 2048: action stack: 195136 bytes (painted 1048576)
+c 2048: action     474205096 ticks
+c 2048: action ops: mulsq 354354
+c 2048:             sq    77275
+c 2048:             addsub 517293
+c 2048: ct fp_sq2 samples 7000 elapsed 9384706
+c 2048: ct fp_sq2 zero   n=992 min 1273
+c 2048: ct fp_sq2 zero   max 1274
+c 2048: ct fp_sq2 zero   mean x100 127346
+c 2048: ct fp_sq2 zero   sum 1263277
+c 2048: ct fp_sq2 zero   sumsq 1608738935
+c 2048: ct fp_sq2 one    n=971 min 1273
+c 2048: ct fp_sq2 one    max 1274
+c 2048: ct fp_sq2 one    mean x100 127348
+c 2048: ct fp_sq2 one    sum 1236552
+c 2048: ct fp_sq2 one    sumsq 1574728202
+c 2048: ct fp_sq2 p-1    n=1041 min 1273
+c 2048: ct fp_sq2 p-1    max 1274
+c 2048: ct fp_sq2 p-1    mean x100 127344
+c 2048: ct fp_sq2 p-1    sum 1325659
+c 2048: ct fp_sq2 p-1    sumsq 1688157591
+c 2048: ct fp_sq2 fixed  n=980 min 1273
+c 2048: ct fp_sq2 fixed  max 1274
+c 2048: ct fp_sq2 fixed  mean x100 127345
+c 2048: ct fp_sq2 fixed  sum 1247986
+c 2048: ct fp_sq2 fixed  sumsq 1589254382
+c 2048: ct fp_sq2 random n=1002 min 1273
+c 2048: ct fp_sq2 random max 1274
+c 2048: ct fp_sq2 random mean x100 127348
+c 2048: ct fp_sq2 random sum 1276033
+c 2048: ct fp_sq2 random sumsq 1625010447
+c 2048: ct fp_sq2 small  n=988 min 1273
+c 2048: ct fp_sq2 small  max 1274
+c 2048: ct fp_sq2 small  mean x100 127345
+c 2048: ct fp_sq2 small  sum 1258169
+c 2048: ct fp_sq2 small  sumsq 1602216067
+c 2048: ct fp_sq2 low    n=1026 min 1273
+c 2048: ct fp_sq2 low    max 1274
+c 2048: ct fp_sq2 low    mean x100 127346
+c 2048: ct fp_sq2 low    sum 1306571
+c 2048: ct fp_sq2 low    sumsq 1663867485
+c 2048: ct fp_mul4 samples 7000 elapsed 18298576
+c 2048: ct fp_mul4 zero   n=938 min 2546
+c 2048: ct fp_mul4 zero   max 2547
+c 2048: ct fp_mul4 zero   mean x100 254688
+c 2048: ct fp_mul4 zero   sum 2388981
+c 2048: ct fp_mul4 zero   sumsq 6084467277
+c 2048: ct fp_mul4 one    n=988 min 2546
+c 2048: ct fp_mul4 one    max 2547
+c 2048: ct fp_mul4 one    mean x100 254686
+c 2048: ct fp_mul4 one    sum 2516307
+c 2048: ct fp_mul4 one    sumsq 6408705495
+c 2048: ct fp_mul4 p-1    n=1055 min 2546
+c 2048: ct fp_mul4 p-1    max 2547
+c 2048: ct fp_mul4 p-1    mean x100 254688
+c 2048: ct fp_mul4 p-1    sum 2686963
+c 2048: ct fp_mul4 p-1    sumsq 6843384149
+c 2048: ct fp_mul4 fixed  n=1032 min 2546
+c 2048: ct fp_mul4 fixed  max 2547
+c 2048: ct fp_mul4 fixed  mean x100 254689
+c 2048: ct fp_mul4 fixed  sum 2628398
+c 2048: ct fp_mul4 fixed  sumsq 6694259830
+c 2048: ct fp_mul4 random n=989 min 2546
+c 2048: ct fp_mul4 random max 2547
+c 2048: ct fp_mul4 random mean x100 254689
+c 2048: ct fp_mul4 random sum 2518878
+c 2048: ct fp_mul4 random sumsq 6415314936
+c 2048: ct fp_mul4 small  n=971 min 2546
+c 2048: ct fp_mul4 small  max 2547
+c 2048: ct fp_mul4 small  mean x100 254686
+c 2048: ct fp_mul4 small  sum 2473009
+c 2048: ct fp_mul4 small  sumsq 6298428035
+c 2048: ct fp_mul4 low    n=1027 min 2546
+c 2048: ct fp_mul4 low    max 2547
+c 2048: ct fp_mul4 low    mean x100 254686
+c 2048: ct fp_mul4 low    sum 2615632
+c 2048: ct fp_mul4 low    sumsq 6661665902
+c 2048: RESULT: PASS
+asm 2048: CTIDH fp test: BITS=2048, 64 limbs
+asm 2048: fp backend: RV32 assembly
+asm 2048: fp correctness (500 random + edge cases): OK
+asm 2048: fp_mul3    144090 ticks / 200
+asm 2048: fp_mul4    288204 ticks / 200
+asm 2048: fp_sq1     114100 ticks / 200
+asm 2048: fp_add3    2840 ticks / 200
+asm 2048: fp_sub3    2196 ticks / 200
+asm 2048: fp_cswap   1044 ticks / 200
+asm 2048: fp_inv     5571421 ticks / 4
+asm 2048: fp_sqrt    5566347 ticks / 4
+asm 2048: ct fp_mul3 samples 7000 elapsed 5513845
+asm 2048: ct fp_mul3 zero   n=991 min 720
+asm 2048: ct fp_mul3 zero   max 721
+asm 2048: ct fp_mul3 zero   mean x100 72051
+asm 2048: ct fp_mul3 zero   sum 714026
+asm 2048: ct fp_mul3 zero   sumsq 514463546
+asm 2048: ct fp_mul3 one    n=980 min 720
+asm 2048: ct fp_mul3 one    max 721
+asm 2048: ct fp_mul3 one    mean x100 72051
+asm 2048: ct fp_mul3 one    sum 706109
+asm 2048: ct fp_mul3 one    sumsq 508765469
+asm 2048: ct fp_mul3 p-1    n=1060 min 720
+asm 2048: ct fp_mul3 p-1    max 721
+asm 2048: ct fp_mul3 p-1    mean x100 72050
+asm 2048: ct fp_mul3 p-1    sum 763738
+asm 2048: ct fp_mul3 p-1    sumsq 550279258
+asm 2048: ct fp_mul3 fixed  n=1007 min 720
+asm 2048: ct fp_mul3 fixed  max 721
+asm 2048: ct fp_mul3 fixed  mean x100 72052
+asm 2048: ct fp_mul3 fixed  sum 725568
+asm 2048: ct fp_mul3 fixed  sumsq 522789648
+asm 2048: ct fp_mul3 random n=982 min 720
+asm 2048: ct fp_mul3 random max 721
+asm 2048: ct fp_mul3 random mean x100 72050
+asm 2048: ct fp_mul3 random sum 707532
+asm 2048: ct fp_mul3 random sumsq 509777772
+asm 2048: ct fp_mul3 small  n=1001 min 720
+asm 2048: ct fp_mul3 small  max 721
+asm 2048: ct fp_mul3 small  mean x100 72050
+asm 2048: ct fp_mul3 small  sum 721226
+asm 2048: ct fp_mul3 small  sumsq 519647546
+asm 2048: ct fp_mul3 low    n=979 min 720
+asm 2048: ct fp_mul3 low    max 721
+asm 2048: ct fp_mul3 low    mean x100 72051
+asm 2048: ct fp_mul3 low    sum 705385
+asm 2048: ct fp_mul3 low    sumsq 508241305
+asm 2048: action stack: 194896 bytes (painted 1048576)
+asm 2048: action     256823189 ticks
+asm 2048: action ops: mulsq 354354
+asm 2048:             sq    77275
+asm 2048:             addsub 517293
+asm 2048: ct fp_sq2 samples 7000 elapsed 4464266
+asm 2048: ct fp_sq2 zero   n=992 min 570
+asm 2048: ct fp_sq2 zero   max 571
+asm 2048: ct fp_sq2 zero   mean x100 57059
+asm 2048: ct fp_sq2 zero   sum 566027
+asm 2048: ct fp_sq2 zero   sumsq 322970567
+asm 2048: ct fp_sq2 one    n=971 min 570
+asm 2048: ct fp_sq2 one    max 571
+asm 2048: ct fp_sq2 one    mean x100 57055
+asm 2048: ct fp_sq2 one    sum 554007
+asm 2048: ct fp_sq2 one    sumsq 316090617
+asm 2048: ct fp_sq2 p-1    n=1041 min 570
+asm 2048: ct fp_sq2 p-1    max 571
+asm 2048: ct fp_sq2 p-1    mean x100 57057
+asm 2048: ct fp_sq2 p-1    sum 593970
+asm 2048: ct fp_sq2 p-1    sumsq 338905500
+asm 2048: ct fp_sq2 fixed  n=980 min 570
+asm 2048: ct fp_sq2 fixed  max 571
+asm 2048: ct fp_sq2 fixed  mean x100 57054
+asm 2048: ct fp_sq2 fixed  sum 559135
+asm 2048: ct fp_sq2 fixed  sumsq 319012435
+asm 2048: ct fp_sq2 random n=1002 min 570
+asm 2048: ct fp_sq2 random max 571
+asm 2048: ct fp_sq2 random mean x100 57055
+asm 2048: ct fp_sq2 random sum 571700
+asm 2048: ct fp_sq2 random sumsq 326188760
+asm 2048: ct fp_sq2 small  n=988 min 570
+asm 2048: ct fp_sq2 small  max 571
+asm 2048: ct fp_sq2 small  mean x100 57056
+asm 2048: ct fp_sq2 small  sum 563716
+asm 2048: ct fp_sq2 small  sumsq 321635596
+asm 2048: ct fp_sq2 low    n=1026 min 570
+asm 2048: ct fp_sq2 low    max 571
+asm 2048: ct fp_sq2 low    mean x100 57056
+asm 2048: ct fp_sq2 low    sum 585404
+asm 2048: ct fp_sq2 low    sumsq 334013744
+asm 2048: ct fp_mul4 samples 7000 elapsed 10558115
+asm 2048: ct fp_mul4 zero   n=938 min 1441
+asm 2048: ct fp_mul4 zero   max 1442
+asm 2048: ct fp_mul4 zero   mean x100 144110
+asm 2048: ct fp_mul4 zero   sum 1351754
+asm 2048: ct fp_mul4 zero   sumsq 1948015946
+asm 2048: ct fp_mul4 one    n=988 min 1441
+asm 2048: ct fp_mul4 one    max 1442
+asm 2048: ct fp_mul4 one    mean x100 144108
+asm 2048: ct fp_mul4 one    sum 1423790
+asm 2048: ct fp_mul4 one    sumsq 2051799634
+asm 2048: ct fp_mul4 p-1    n=1055 min 1441
+asm 2048: ct fp_mul4 p-1    max 1442
+asm 2048: ct fp_mul4 p-1    mean x100 144111
+asm 2048: ct fp_mul4 p-1    sum 1520372
+asm 2048: ct fp_mul4 p-1    sumsq 2191024766
+asm 2048: ct fp_mul4 fixed  n=1032 min 1441
+asm 2048: ct fp_mul4 fixed  max 1442
+asm 2048: ct fp_mul4 fixed  mean x100 144109
+asm 2048: ct fp_mul4 fixed  sum 1487209
+asm 2048: ct fp_mul4 fixed  sumsq 2143208043
+asm 2048: ct fp_mul4 random n=989 min 1441
+asm 2048: ct fp_mul4 random max 1442
+asm 2048: ct fp_mul4 random mean x100 144110
+asm 2048: ct fp_mul4 random sum 1425249
+asm 2048: ct fp_mul4 random sumsq 2053928009
+asm 2048: ct fp_mul4 small  n=971 min 1441
+asm 2048: ct fp_mul4 small  max 1442
+asm 2048: ct fp_mul4 small  mean x100 144110
+asm 2048: ct fp_mul4 small  sum 1399309
+asm 2048: ct fp_mul4 small  sumsq 2016545585
+asm 2048: ct fp_mul4 low    n=1027 min 1441
+asm 2048: ct fp_mul4 low    max 1442
+asm 2048: ct fp_mul4 low    mean x100 144111
+asm 2048: ct fp_mul4 low    sum 1480020
+asm 2048: ct fp_mul4 low    sumsq 2132871766
+asm 2048: RESULT: PASS

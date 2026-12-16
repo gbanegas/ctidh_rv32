@@ -1,0 +1,15 @@
+kernel,cycles_per_iter
+add_indep,19.99
+add_dep,19.99
+mul_indep,20.99
+mulhu_indep,84.99
+mul_dep,20.99
+mul_use0,20.99
+mul_mulhu,52.99
+lw_indep,36.99
+lw_use0,36.99
+lw_use2,26.99
+sw,36.99
+sltu,20.99
+limb_step,27.99
+limb_step2,32.99

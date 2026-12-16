@@ -1,0 +1,10 @@
+size,stage,bytes,note
+511,compact,50640,recorded during development on the intermediate code state (test_ctidh_fp stack painting); not reproducible from the final tree
+1024,compact,114048,recorded during development on the intermediate code state
+2048,compact,294448,recorded during development on the intermediate code state
+511,scoped,38672,recorded during development on the intermediate code state
+1024,scoped,86048,recorded during development on the intermediate code state
+2048,scoped,219744,recorded during development on the intermediate code state
+511,karatsuba,35968,recorded during development on the intermediate code state
+1024,karatsuba,79824,recorded during development on the intermediate code state
+2048,karatsuba,202496,recorded during development on the intermediate code state

@@ -1,0 +1,71 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0x12008
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+============================
+CTIDH fp test: BITS=1024, 32 limbs
+fp backend: RV32 assembly
+fp correctness (1000 random + edge cases): OK
+fp_mul3    1260951 ticks / 200
+fp_sq1     1263750 ticks / 200
+fp_add3    226352 ticks / 200
+fp_sub3    171752 ticks / 200
+fp_cswap   86753 ticks / 200
+fp_inv     30067423 ticks / 4
+fp_sqrt    30050112 ticks / 4
+ct fp_mul3 zero   n=432 min 6301
+ct fp_mul3 zero   max 6302
+ct fp_mul3 zero   mean x100 630151
+ct fp_mul3 one    n=399 min 6301
+ct fp_mul3 one    max 6302
+ct fp_mul3 one    mean x100 630151
+ct fp_mul3 p-1    n=371 min 6301
+ct fp_mul3 p-1    max 6302
+ct fp_mul3 p-1    mean x100 630151
+ct fp_mul3 fixed  n=393 min 6301
+ct fp_mul3 fixed  max 6302
+ct fp_mul3 fixed  mean x100 630150
+ct fp_mul3 random n=405 min 6301
+ct fp_mul3 random max 6302
+ct fp_mul3 random mean x100 630144
+action stack: 76224 bytes (painted 232608)
+action     3588290211 ticks
+action ops: mulsq 388883
+            sq    92920
+            addsub 498490
+ct fp_sq2 zero   n=353 min 6313
+ct fp_sq2 zero   max 6314
+ct fp_sq2 zero   mean x100 631350
+ct fp_sq2 one    n=444 min 6313
+ct fp_sq2 one    max 6314
+ct fp_sq2 one    mean x100 631346
+ct fp_sq2 p-1    n=381 min 6313
+ct fp_sq2 p-1    max 6314
+ct fp_sq2 p-1    mean x100 631350
+ct fp_sq2 fixed  n=395 min 6313
+ct fp_sq2 fixed  max 6314
+ct fp_sq2 fixed  mean x100 631347
+ct fp_sq2 random n=427 min 6313
+ct fp_sq2 random max 6314
+ct fp_sq2 random mean x100 631348
+RESULT: PASS
+============================
+
+========== [PASS] ==========úESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038dd6e
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x40380000,len:0x4c
+load:0x40380100,len:0x12008
+entry 0x40380000
+cpu: 160 MHz (clk src 1)
+============================
+CTIDH fp test: BITS=1024, 32 limbs
+fp backend: RV32 assembly
